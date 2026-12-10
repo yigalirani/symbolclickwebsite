@@ -13,6 +13,9 @@
 		"serve": "tsx scripts/serve.ts",
 		"tsc": "tsc --noEmit"
 	},
+  "scriptsmon":{
+    "build":["**/*.md","**/*.ts"]
+  },
 	"dependencies": {
 		"cheerio": "^1.0.0",
 		"js-yaml": "^4.1.0",
