@@ -26,7 +26,7 @@ contactus@symbolclick.com
 
 # Development credits
 
-<img src="http://symbolclick.com/yigal.jpg" style="float:left; margin:6pt;" alt="" width="154" height="185">
+<img src="../assets/yigal.jpg" style="float:left; margin:6pt;" alt="" width="154" height="185">
 
 **Yigal Irani**: XML Marker was one of my focus areas in recent years. Version 2.0 embodies thousands of hours of work and fixes the much requested Unicode problem as well as many other bug fixes and features. I hope you’ll find it usefull
 

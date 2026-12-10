@@ -92,7 +92,7 @@ function split_header(text: string): { header: FileHeader; rest: string } {
 	return { header, rest: text.slice(match[0].length) };
 }
 function rewrite_links(html: string): string {
-	return html.replace(/https?:\/\/(?:www\.)?symbolclick\.com\//gi, "/");
+	return html.replace(/\.\.\/assets\//g, "/").replace(/https?:\/\/(?:www\.)?symbolclick\.com\//gi, "/");
 }
 function render_nav_items(nodes: NavNode[], current: string): string {
 	let out = "";

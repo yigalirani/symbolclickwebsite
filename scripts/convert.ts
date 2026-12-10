@@ -104,6 +104,20 @@ function extract_page(html: string, url: string): PageMeta & { body: string } {
 	clone.find(".comment_line, .comment, .toc_box_next_link, .copyright").remove();
 	clone.find("a[href*='user.php']").remove();
 	clone.find("script, style").remove();
+	const page_dir = dir_of(url);
+	clone.find("img").each(function rewrite_img() {
+		const el = $(this);
+		let src = el.attr("src") || "";
+		if (!src || /^(data:|mailto:|\/\/)/i.test(src)) {
+			return;
+		}
+		src = src.replace(/^https?:\/\/(?:www\.)?symbolclick\.com/i, "");
+		if (/^https?:/i.test(src)) {
+			return;
+		}
+		const root_rel = src.startsWith("/") ? src : page_dir + src;
+		el.attr("src", "../assets" + root_rel.replace(/\/\.\//g, "/"));
+	});
 	const heading_el = clone.find("h1").first();
 	const heading = heading_el.length > 0 ? collapse(heading_el.text()) : title;
 	heading_el.remove();

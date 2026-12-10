@@ -42,7 +42,7 @@ More features include table sorting, syntax-highlighting editor, automatic inden
 
 XML Marker have full internationalization support with both Unicode/utf-8 and code page encoding.
 
-<map name="ppppp"><area shape="RECT" alt="Tree View" coords="40,209,116,232" href="the_tree_view.htm"><area shape="RECT" alt="" coords="423,317,499,340" href="the_tree_selection_browser.htm"><area shape="RECT" alt="" coords="279,85,491,107" href="color-coded_text_range_highlighting.htm"></map><img alt="" src="intro2.gif" usemap="#ppppp" border="0">
+<map name="ppppp"><area shape="RECT" alt="Tree View" coords="40,209,116,232" href="the_tree_view.htm"><area shape="RECT" alt="" coords="423,317,499,340" href="the_tree_selection_browser.htm"><area shape="RECT" alt="" coords="279,85,491,107" href="color-coded_text_range_highlighting.htm"></map><img alt="" src="../assets/intro2.gif" usemap="#ppppp" border="0">
 
 ## Quick start
 
@@ -56,7 +56,7 @@ To get started, load an existing XML files, or type your own.
 -   Type new XML and see how the [error indicator](syntax_checking.htm) changes as you type.
 -   Click on the [tree](the_tree_view.htm) to the left to quickly browse the hierarchical nature of your XML.
 -   Click on the cells of the tables that use see how the text is highlighted.
--   Click anywhere in your text, and then click on the “locate in tree” <img alt="" src="locate_in_tree.gif"> button.
+-   Click anywhere in your text, and then click on the “locate in tree” <img alt="" src="../assets/locate_in_tree.gif"> button.
 -   Click on the [indent](indentation.htm) button to layout your XML in a prettier way.
 
 ## The Tree View
@@ -71,7 +71,7 @@ The Tree view has branches for each of the elements of the XML. Each branch is l
 **Text Range Hightlighting**  
 Selecting one of the tree branches highlights the corresponding XML element in the text editor. The highlighted text has a light blue background color surrounded with a thin dark line (More about text range highlighting in the [navigation](navigation.htm) section):
 
-<img alt="" src="tree_view1.gif"> *Screenshot: The Tree view with highlighted text.*
+<img alt="" src="../assets/tree_view1.gif"> *Screenshot: The Tree view with highlighted text.*
 
 **The tree view when errors are present.**  
 If you load a document that contains syntax errors, then XML Marker will not be able to show the Tree View. The reason is that XML Marker failed parsing the document due do the syntax error.
@@ -86,7 +86,7 @@ However, if you already have a valid tree view and than, by modifying the text, 
 XML Marker uses different icons to represent the different parts of the XML document. The Icons are used in the Tree View and in the Tree Selection Browser. The icons are summarized in following table:  
   
 
-<table border="0" cellspacing="0" cellpadding="0"><tbody><tr><td bgcolor="Navy"><a href="chm/toc.hhc"></a><table border="0" cellspacing="1" cellpadding="4"><tbody><tr><td bgcolor="Yellow"><b>Icon</b></td><td bgcolor="Yellow"><b>Meaning</b></td><td bgcolor="Yellow"><b>Example</b></td></tr><tr><td bgcolor="#E8E8FF"><img src="attrib_icon.gif" width="11" height="12" border="0" alt=""></td><td bgcolor="#E8E8FF">Attribute</td><td bgcolor="#E8E8FF"><font color="#800080">name</font><font color="#0000FF">=</font><font color="#FF0000">"value"</font></td></tr><tr><td bgcolor="#E8E8FF"><img src="empty_tag.gif" width="16" height="9" border="0" alt=""></td><td bgcolor="#E8E8FF">empty tag</td><td bgcolor="#E8E8FF"><font color="#0000ff">&lt;<strong><font color="#000066">empty_tag</font></strong>/&gt;</font></td></tr><tr><td bgcolor="#E8E8FF"><img src="text_icon.gif" width="16" height="10" border="0" alt=""></td><td bgcolor="#E8E8FF">A tag containing only character data (untagged text).</td><td bgcolor="#E8E8FF"><font color="#0000ff">&lt;<strong><font color="#000066">name</font></strong>&gt;<font color="#000000">john</font>&lt;/</font><font color="#0000ff"><font color="#000066"><strong>name</strong></font>&gt;<br>&lt;<strong><font color="#000066">name</font></strong>&gt;&lt;/<strong><font color="#000066">name</font></strong>&gt;</font></td></tr><tr><td bgcolor="#E8E8FF"><img src="single_attrib_tag.gif" width="19" height="16" border="0" alt=""></td><td bgcolor="#E8E8FF">A tag containing exactly one attribute and no content.</td><td bgcolor="#E8E8FF"><font color="#0000ff">&lt;</font><strong><font color="#000066">person</font></strong> <font color="#9900cc">name</font><font color="#0000ff">=</font><font color="#ff0000">"john smith"</font><font color="#0000ff">/&gt;</font><br><font color="#0000ff">&lt;</font><strong><font color="#000066">person</font></strong> <font color="#9900cc">name</font><font color="#0000ff">=</font><font color="#ff0000">"john smith"</font><font color="#0000ff">&gt;&lt;</font><strong><font color="#000066">person</font></strong><font color="#0000ff">&gt;</font></td></tr><tr><td bgcolor="#E8E8FF"><img height="14" alt="" src="attibs_icons.gif" width="19" border="0"></td><td bgcolor="#E8E8FF">A tag containing more then one attribute and no content.</td><td bgcolor="#E8E8FF"><font color="#0000cc">&lt;</font><strong><font color="#000066">person</font></strong>&nbsp;<font color="#990099">first_name</font><font color="#0000cc">=</font><font color="#ff0000">"john"</font>&nbsp;<font color="#990099">last_name</font><font color="#0000cc">=</font><font color="#ff0000">"smith"</font><font color="#0000cc">/&gt;</font></td></tr><tr><td bgcolor="#E8E8FF"><img height="14" alt="" src="text_and_attrib.gif" width="16" border="0"></td><td bgcolor="#E8E8FF">A tag that has character data and at least one attribute.</td><td bgcolor="#E8E8FF"><p><font color="#0000cc">&lt;<strong><font color="#000066">tag</font></strong> <font color="#9900cc">name</font> =<font color="#ff0000">"value"</font>&gt;<font color="#000000">some character data</font>&lt;/<strong><font color="#000066">tag</font></strong>&gt;</font></p></td></tr><tr><td bgcolor="#E8E8FF"><img height="13" alt="" src="tag_with_tags.gif" width="17" border="0"></td><td bgcolor="#E8E8FF">A tag that has at least one subtag. Optionally, it may contain character data and attributes.</td><td bgcolor="#E8E8FF"><font color="#0000cc">&lt;<font color="#000066"><strong>tag</strong></font> <font color="#9900cc">name</font>=<font color="#ff0000">"value"</font>&gt;&lt;<strong><font color="#000066">tabtag</font></strong>/&gt;&lt;/<strong><font color="#000066">tag</font></strong>&gt;</font></td></tr><tr><td bgcolor="#E8E8FF"><img height="17" alt="" src="text_segment_icon.gif" width="13" border="0"></td><td bgcolor="#E8E8FF">The character data (untagged text) contained in a tag</td><td bgcolor="#E8E8FF"><font color="#0000ff">&lt;<strong><font color="#000066">tag</font></strong>&gt;<font color="#000000">This is character data</font>&lt;/<strong><font color="#000066">tag</font></strong>&gt;</font></td></tr><tr><td bgcolor="#E8E8FF"><img height="16" alt="" src="dtd_elemnt.gif" width="15" border="0"></td><td bgcolor="#E8E8FF">Any DTD element</td><td bgcolor="#E8E8FF"><font color="#0000ff">&lt;!<strong><font color="#000066">ELEMENT</font></strong> name <font color="#cc00cc">(#PCDATA)</font> &gt;<br></font></td></tr><tr><td bgcolor="#E8E8FF"><img height="16" alt="" src="conditional_block_icon.gif" width="17" border="0"></td><td bgcolor="#E8E8FF">DTD conditonal block</td><td bgcolor="#E8E8FF"><font color="#0000ff">&lt;![%<strong><font color="#000066">should_include_block</font></strong>;[<font color="#9900cc">%block_ref;</font>&lt;]]&gt;</font></td></tr><tr><td bgcolor="#E8E8FF"><img height="14" alt="" src="doctype_icon.gif" width="17" border="0"></td><td bgcolor="#E8E8FF">"DOCTYPE" part or the root of a DTD.</td><td bgcolor="#E8E8FF"><font color="#0000ff">&lt;!<strong><font color="#000066">DOCTYPE</font></strong> <font color="#9900ff">root_tag</font> <font color="#9900ff">SYSTEM</font> <font color="#ff0000">"dtd_location.dtd"</font>&gt;<br></font></td></tr></tbody></table></td></tr></tbody></table>
+<table border="0" cellspacing="0" cellpadding="0"><tbody><tr><td bgcolor="Navy"><a href="chm/toc.hhc"></a><table border="0" cellspacing="1" cellpadding="4"><tbody><tr><td bgcolor="Yellow"><b>Icon</b></td><td bgcolor="Yellow"><b>Meaning</b></td><td bgcolor="Yellow"><b>Example</b></td></tr><tr><td bgcolor="#E8E8FF"><img src="../assets/attrib_icon.gif" width="11" height="12" border="0" alt=""></td><td bgcolor="#E8E8FF">Attribute</td><td bgcolor="#E8E8FF"><font color="#800080">name</font><font color="#0000FF">=</font><font color="#FF0000">"value"</font></td></tr><tr><td bgcolor="#E8E8FF"><img src="../assets/empty_tag.gif" width="16" height="9" border="0" alt=""></td><td bgcolor="#E8E8FF">empty tag</td><td bgcolor="#E8E8FF"><font color="#0000ff">&lt;<strong><font color="#000066">empty_tag</font></strong>/&gt;</font></td></tr><tr><td bgcolor="#E8E8FF"><img src="../assets/text_icon.gif" width="16" height="10" border="0" alt=""></td><td bgcolor="#E8E8FF">A tag containing only character data (untagged text).</td><td bgcolor="#E8E8FF"><font color="#0000ff">&lt;<strong><font color="#000066">name</font></strong>&gt;<font color="#000000">john</font>&lt;/</font><font color="#0000ff"><font color="#000066"><strong>name</strong></font>&gt;<br>&lt;<strong><font color="#000066">name</font></strong>&gt;&lt;/<strong><font color="#000066">name</font></strong>&gt;</font></td></tr><tr><td bgcolor="#E8E8FF"><img src="../assets/single_attrib_tag.gif" width="19" height="16" border="0" alt=""></td><td bgcolor="#E8E8FF">A tag containing exactly one attribute and no content.</td><td bgcolor="#E8E8FF"><font color="#0000ff">&lt;</font><strong><font color="#000066">person</font></strong> <font color="#9900cc">name</font><font color="#0000ff">=</font><font color="#ff0000">"john smith"</font><font color="#0000ff">/&gt;</font><br><font color="#0000ff">&lt;</font><strong><font color="#000066">person</font></strong> <font color="#9900cc">name</font><font color="#0000ff">=</font><font color="#ff0000">"john smith"</font><font color="#0000ff">&gt;&lt;</font><strong><font color="#000066">person</font></strong><font color="#0000ff">&gt;</font></td></tr><tr><td bgcolor="#E8E8FF"><img height="14" alt="" src="../assets/attibs_icons.gif" width="19" border="0"></td><td bgcolor="#E8E8FF">A tag containing more then one attribute and no content.</td><td bgcolor="#E8E8FF"><font color="#0000cc">&lt;</font><strong><font color="#000066">person</font></strong>&nbsp;<font color="#990099">first_name</font><font color="#0000cc">=</font><font color="#ff0000">"john"</font>&nbsp;<font color="#990099">last_name</font><font color="#0000cc">=</font><font color="#ff0000">"smith"</font><font color="#0000cc">/&gt;</font></td></tr><tr><td bgcolor="#E8E8FF"><img height="14" alt="" src="../assets/text_and_attrib.gif" width="16" border="0"></td><td bgcolor="#E8E8FF">A tag that has character data and at least one attribute.</td><td bgcolor="#E8E8FF"><p><font color="#0000cc">&lt;<strong><font color="#000066">tag</font></strong> <font color="#9900cc">name</font> =<font color="#ff0000">"value"</font>&gt;<font color="#000000">some character data</font>&lt;/<strong><font color="#000066">tag</font></strong>&gt;</font></p></td></tr><tr><td bgcolor="#E8E8FF"><img height="13" alt="" src="../assets/tag_with_tags.gif" width="17" border="0"></td><td bgcolor="#E8E8FF">A tag that has at least one subtag. Optionally, it may contain character data and attributes.</td><td bgcolor="#E8E8FF"><font color="#0000cc">&lt;<font color="#000066"><strong>tag</strong></font> <font color="#9900cc">name</font>=<font color="#ff0000">"value"</font>&gt;&lt;<strong><font color="#000066">tabtag</font></strong>/&gt;&lt;/<strong><font color="#000066">tag</font></strong>&gt;</font></td></tr><tr><td bgcolor="#E8E8FF"><img height="17" alt="" src="../assets/text_segment_icon.gif" width="13" border="0"></td><td bgcolor="#E8E8FF">The character data (untagged text) contained in a tag</td><td bgcolor="#E8E8FF"><font color="#0000ff">&lt;<strong><font color="#000066">tag</font></strong>&gt;<font color="#000000">This is character data</font>&lt;/<strong><font color="#000066">tag</font></strong>&gt;</font></td></tr><tr><td bgcolor="#E8E8FF"><img height="16" alt="" src="../assets/dtd_elemnt.gif" width="15" border="0"></td><td bgcolor="#E8E8FF">Any DTD element</td><td bgcolor="#E8E8FF"><font color="#0000ff">&lt;!<strong><font color="#000066">ELEMENT</font></strong> name <font color="#cc00cc">(#PCDATA)</font> &gt;<br></font></td></tr><tr><td bgcolor="#E8E8FF"><img height="16" alt="" src="../assets/conditional_block_icon.gif" width="17" border="0"></td><td bgcolor="#E8E8FF">DTD conditonal block</td><td bgcolor="#E8E8FF"><font color="#0000ff">&lt;![%<strong><font color="#000066">should_include_block</font></strong>;[<font color="#9900cc">%block_ref;</font>&lt;]]&gt;</font></td></tr><tr><td bgcolor="#E8E8FF"><img height="14" alt="" src="../assets/doctype_icon.gif" width="17" border="0"></td><td bgcolor="#E8E8FF">"DOCTYPE" part or the root of a DTD.</td><td bgcolor="#E8E8FF"><font color="#0000ff">&lt;!<strong><font color="#000066">DOCTYPE</font></strong> <font color="#9900ff">root_tag</font> <font color="#9900ff">SYSTEM</font> <font color="#ff0000">"dtd_location.dtd"</font>&gt;<br></font></td></tr></tbody></table></td></tr></tbody></table>
 
 *Table: the diffrent icons used in the tree view.*
 
@@ -104,7 +104,7 @@ When you select an element in the tree view, XML Marker collects all the informa
 
 The following screenshot shows a typical Tree Selection Browser display:
 
-<img alt="" src="tree_selection_browser.gif">  
+<img alt="" src="../assets/tree_selection_browser.gif">  
 *The Tree Selection Browser*
 
 **Attribute table.**  
@@ -115,7 +115,7 @@ The attribute table has one row for each attribute. It has two columns: one for 
 **Character data**  
 If you select a character data (text) branch, then XML Marker will display the value using a text viewer. The viewer wraps the text, and does not display the spaces at the beginning of lines:
 
-<img alt="" src="chardata.gif">  
+<img alt="" src="../assets/chardata.gif">  
 *Screenshot: handling character data.*
 
 **Vertical scrolling**  
@@ -164,7 +164,7 @@ The table has one row for each subtag or character data section. The name of the
   
 Common attributes and sub-subtags are collected and shown in additional columns:  
   
-<img src="table_views.gif" width="539" height="464" border="0" alt="">  
+<img src="../assets/table_views.gif" width="539" height="464" border="0" alt="">  
 *Screenshot: A Subtags Table.*  
   
   
@@ -184,7 +184,7 @@ Different columns are used for these types. These columns always appear in the f
 
 The following screenshot demonstrate this:  
   
-<img src="subtags.gif" width="539" height="464" border="0" alt="">  
+<img src="../assets/subtags.gif" width="539" height="464" border="0" alt="">  
 *Screenshot: the diffrent columns of the subtag table.*  
   
 **About the sub-subtags columns**  
@@ -200,7 +200,7 @@ The content depends on the nature of the sub-subtag. These are two special cases
   
 All the other types show the sub-subtag name together with the [appropriate icon](the_icons.htm). The following screenshot demonstrate this. It also demonstrates the examples from the above table:  
   
-<img src="subsubtags.gif" width="539" height="464" border="0" alt="">  
+<img src="../assets/subsubtags.gif" width="539" height="464" border="0" alt="">  
 *screenshot: the diffrent subtags.*
 
 ## Multiple occurrences.
@@ -210,7 +210,7 @@ All the other types show the sub-subtag name together with the [appropriate icon
 **Sub-subtags with multiple occurrences.**  
 If a subtag contains more then one tag with the same name, then XML Marker shows the tag name and the number of occurrences. In the following screenshot, look for **person1 (2 occurrences)**:  
   
-<img src="multi_occur.gif" width="539" height="464" border="0" alt="">  
+<img src="../assets/multi_occur.gif" width="539" height="464" border="0" alt="">  
 *Screenshot: mutiply ocuurances*  
   
   
@@ -226,7 +226,7 @@ Some XML texts have subtags with unique attribute names - the attribute name app
   
 This may lead to creating of too many attribute columns, which may leads to a confusing display. The following screenshot shows such a case:  
   
-<img src="unique.gif" width="539" height="464" border="0" alt="">  
+<img src="../assets/unique.gif" width="539" height="464" border="0" alt="">  
 *Screenshot: too many columns.*  
   
 Judging by the above example, this is not such a big problem, but some XML files can produce hundreds of these single-occupancy columns.  
@@ -236,7 +236,7 @@ To solve this problem, XML Marker consolidates such columns by replacing them wi
   
 This column cells contain the unique attributes of the corresponding subtags. If a subtag has exactly one unique attribute, then it's cell reads: attribute\_name="attribute\_value". If there is more then one, then the text is the number of unique attributes. The following screenshot is the same as the above, with this feature on:  
   
-<img src="unique2.gif" width="539" height="464" border="0" alt="">  
+<img src="../assets/unique2.gif" width="539" height="464" border="0" alt="">  
 *Screenshot: the "unique attributes" feature reduces the number of columns*  
   
 **Unique subtags**  
@@ -251,9 +251,9 @@ To turn on this feature, go to the options menu and select "unique consolidation
 <div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
 **As you type syntax check.**  
-XML Marker constantly monitors your XML code for any syntax errors (It does not yet validate against DTD). When it finds an error, it highlights the exact location and nature of the error using an arrow-like red mark <img height="9" alt="" src="red_arrow.gif" width="16" border="0">:  
+XML Marker constantly monitors your XML code for any syntax errors (It does not yet validate against DTD). When it finds an error, it highlights the exact location and nature of the error using an arrow-like red mark <img height="9" alt="" src="../assets/red_arrow.gif" width="16" border="0">:  
   
-<img src="animate_syntax.gif" width="540" height="464" border="0" alt="">  
+<img src="../assets/animate_syntax.gif" width="540" height="464" border="0" alt="">  
 *Animated Screenshot: the error indicator*  
   
   
@@ -262,26 +262,26 @@ XML Marker also presents a small table containing information that related to th
   
 In the following screenshot, the "Location" section of the syntax error is highlighted.  
   
-<img height="492" alt="" src="sytax2.gif" width="540" border="0">  
+<img height="492" alt="" src="../assets/sytax2.gif" width="540" border="0">  
 *Screenshot: the error details table.*  
   
   
 **More then one error (warnings)**  
-Some errors, like in the above example, prevent XML Marker from further examining the code. Others, such as mismatching start and end tags, are easier to recover from and to continue parsing. XML Marker labels them as "warnings" and highlight them using a yellow arrow <img height="9" alt="" src="yellow_arrow.gif" width="16" border="0">, rather then red.  
+Some errors, like in the above example, prevent XML Marker from further examining the code. Others, such as mismatching start and end tags, are easier to recover from and to continue parsing. XML Marker labels them as "warnings" and highlight them using a yellow arrow <img height="9" alt="" src="../assets/yellow_arrow.gif" width="16" border="0">, rather then red.  
   
 **The error tree.**  
 XML Marker collects all the errors and warnings and depicts them in a tree structure. The tree is accessible by selection the ".. error(s),.. warning(s)" tab at the left pane.  
   
 When selecting the root element of the error tree, XML Marker shows a table summarizing the error details of all the errors of the tree. Selecting a cell in this table will highlight the corresponding text in the XML:  
   
-<img height="492" alt="" src="sytax4.gif" width="539" border="0">  
+<img height="492" alt="" src="../assets/sytax4.gif" width="539" border="0">  
 *Screenshot: the error tree.*  
   
   
 **When there are no arrows and no warnings.**  
 The error tree still shows, but when selecting it, the tree selection pane will show "this document has no warnings and no errors":  
   
-<img height="492" alt="" src="sytax5.gif" width="539" border="0">  
+<img height="492" alt="" src="../assets/sytax5.gif" width="539" border="0">  
 *Screenshot: no warnings and no errors.*
 
 ## Tools to modify xml.
@@ -301,7 +301,7 @@ XML marker has special text wizards to help you easily add new tags and attribut
 
 For example, the following screenshot shows the “Insert Attribute dialog”.
 
-<img alt="" src="insert_attribute.gif">  
+<img alt="" src="../assets/insert_attribute.gif">  
 *Screenshot: The insert attribute dialog.*
 
 **Select text using the tree and table views.**  
@@ -316,7 +316,7 @@ Clicking an element in the tree will highlight its XML section using a light blu
   
 Both selections are visible at the same time. If the table view cell is a [multiple occurrences](multiple_occurrences.htm) cell, then the all occurrences are highlighted separately in the text. The following screenshot shows such multiple occurrences highlighting:  
   
-<img src="animate_range.gif" width="540" height="464" border="0" alt="">  
+<img src="../assets/animate_range.gif" width="540" height="464" border="0" alt="">  
 *Screenshot: Color-coded text range highlighting*
 
 ## Navigation
@@ -330,32 +330,32 @@ XML Marker let you navigate your xml text using the tree view. Just click the ap
 Some entries in the table view have a small underline. This indicates that you can click the icon. The tree View will select the appropriate branch - see the following animated screenshot for an example.  
   
 **Using the locate in tree function.**  
-Pressing the "locate in tree" icon <img src="locate_in_tree.gif" width="15" height="14" border="0" alt=""> will cause the Tree View to select the closest branch to either the caret (if the editor has the input focus) or the selected cell (if a table View has the input focus). After that the tree view gets the input focus.  
+Pressing the "locate in tree" icon <img src="../assets/locate_in_tree.gif" width="15" height="14" border="0" alt=""> will cause the Tree View to select the closest branch to either the caret (if the editor has the input focus) or the selected cell (if a table View has the input focus). After that the tree view gets the input focus.  
   
   
-<img src="animate_locate.gif" width="540" height="464" border="0" alt="">  
+<img src="../assets/animate_locate.gif" width="540" height="464" border="0" alt="">  
 *Animated screenshot: the locate function*  
   
 **Using the drill feature.**  
-XML Marker maintains a special attribute called the drill location. The drill location is a small green triangle <img src="drill_down_pos.gif" width="11" height="6" border="0" alt="">, located in the text editor, which is used together with the drill up & down feature. This drill position is constantly updated when you select items in the Tree View and the Table Views.  
+XML Marker maintains a special attribute called the drill location. The drill location is a small green triangle <img src="../assets/drill_down_pos.gif" width="11" height="6" border="0" alt="">, located in the text editor, which is used together with the drill up & down feature. This drill position is constantly updated when you select items in the Tree View and the Table Views.  
   
-When clicking the drill up button <img src="drill_up.gif" width="19" height="12" border="0" alt="">, XML Marker causes the tree selection to move to its parent. In the same time, the table views select the cell with the corresponding XML section that contains the drill location.  
+When clicking the drill up button <img src="../assets/drill_up.gif" width="19" height="12" border="0" alt="">, XML Marker causes the tree selection to move to its parent. In the same time, the table views select the cell with the corresponding XML section that contains the drill location.  
   
-Similarly, when clicking drill down button <img src="drill_down.gif" width="19" height="12" border="0" alt="">, the tree selection moves to one of its children. It selects the child that is closest to the drill pos. As in the drill up case, the table views select the cell with the corresponding XML section that contains the drill location.  
+Similarly, when clicking drill down button <img src="../assets/drill_down.gif" width="19" height="12" border="0" alt="">, the tree selection moves to one of its children. It selects the child that is closest to the drill pos. As in the drill up case, the table views select the cell with the corresponding XML section that contains the drill location.  
   
 This is useful for viewing a specific xml element in the context of several table views that belongs to different hierarchal locations. For example, viewing an "order amount" in a "single item" table and in a "all items" table- see the following two screenshots.  
   
 **Screenshot - before drill up.**  
 In the following screenshot, taken before a drill up operation, the "amount" cell is selected in the table view. The table view itself, shows a "single item" table.  
   
-<img src="single_order.gif" width="539" height="464" border="0" alt="">  
+<img src="../assets/single_order.gif" width="539" height="464" border="0" alt="">  
 *Screenshot: before drill up.*  
   
   
 **Screenshot - after drill up.**  
 In the following screenshot, taken after a drill up operation, the "amount" cell is still selected in the table view. But the table shows an "all items" table, and the tree selection moved to its parent.  
   
-<img src="multi_order.gif" width="539" height="464" border="0" alt="">  
+<img src="../assets/multi_order.gif" width="539" height="464" border="0" alt="">  
 *Screenshot: after drill up.*
 
 ## Indentation
@@ -373,13 +373,13 @@ There are several indentation options that you can choose from, all are accessib
 -   Remove comments: checking this option will remove all comments from your XML code.
 
 **Using the indent feature**  
-To use this feature press Ctrl+I. You can also select "Indent" from the edit dialog, or click on in indent icon <img src="indent_icon.gif" width="15" height="14" border="0" alt=""> , located in the toolbar .  
+To use this feature press Ctrl+I. You can also select "Indent" from the edit dialog, or click on in indent icon <img src="../assets/indent_icon.gif" width="15" height="14" border="0" alt=""> , located in the toolbar .  
   
   
 **Screenshot**  
 The following screenshot shows the indent options dialog:  
   
-<img src="indent_options.gif" width="260" height="179" border="0" alt="">  
+<img src="../assets/indent_options.gif" width="260" height="179" border="0" alt="">  
 *Screenshot: the indent options dialog*
 
 ## The Table Selection Browser
@@ -389,13 +389,13 @@ The following screenshot shows the indent options dialog:
 **The Table Selection Browser**  
 This is an optional window - you can turn in on or off from the view menu. This window gives you more information about the selected cell in the Tree View Browser. If the selected cell contains text only, then this browser will use its entire window to show the ext, so you can easily read it:  
   
-<img src="table_selections_browser.gif" width="539" height="465" border="0" alt="">  
+<img src="../assets/table_selections_browser.gif" width="539" height="465" border="0" alt="">  
 *Screenshot: The selected text is expanded.*  
   
 **If the selected cell contains more then text.**  
 If the selected cell contains more then text, for example, an XML tag, then the Table Selection Browser will create the appropriate table views. For example, in the following screenshot the selected cell is a unique attribute cell:  
   
-<img src="unique_selection.gif" width="539" height="465" border="0" alt="">  
+<img src="../assets/unique_selection.gif" width="539" height="465" border="0" alt="">  
 *Screenshot: Unique attribute cell is expanded.*
 
 ## DTD support
@@ -484,7 +484,7 @@ To get started with the new features follow these steps:
 4.  Select an element in the tree and see the corresponding branch expression at the toolbar. Try to edit the expression to select a different branch.
 
 The complete list of changes is after the break..  
-<img alt="" src="intro2.gif">  
+<img alt="" src="../assets/intro2.gif">  
 **New features:**
 
 1.  Unicode: Able to read, write and display Unicode. Supported encodings are UTF8 and UTF16.
