@@ -1,0 +1,22 @@
+{
+	"site_title": "SymbolClick",
+	"top_menu": [
+		{ "label": "XML Marker", "href": "/index.htm" },
+		{ "label": "Numericbase", "href": "/numericbase/spreadsheet.htm" },
+		{ "label": "products", "href": "/products.htm" },
+		{ "label": "download", "href": "/download.htm" },
+		{ "label": "Buy", "href": "/buy.htm" },
+		{ "label": "About", "href": "/about.htm" },
+		{ "label": "Forum", "href": "https://forum.symbolclick.com" },
+		{ "label": "blog", "href": "https://forum.symbolclick.com/c/blog" }
+	],
+	"header": {
+		"logo": "/logo.png",
+		"logo_alt": "xml marker",
+		"cart_href": "/mc2/cart.php?action=show",
+		"cart_icon": "/cart.png",
+		"login_href": "/mc2/user.php?action=login",
+		"login_label": "Login"
+	},
+	"copyright": "Copyright &copy; 2003 - 2026 by symbol click. <a href=\"/about.htm\">Contact info</a>"
+}

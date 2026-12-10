@@ -1,0 +1,28 @@
+{
+	"name": "symbolclick-static",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Static site generator for symbolclick.com content stored in markdown files",
+	"type": "module",
+	"engines": {
+		"node": ">=22"
+	},
+	"scripts": {
+		"convert": "tsx scripts/convert.ts",
+		"build": "tsx scripts/build.ts",
+		"serve": "tsx scripts/serve.ts",
+		"tsc": "tsc --noEmit"
+	},
+	"dependencies": {
+		"cheerio": "^1.0.0",
+		"markdown-it": "^14.1.0",
+		"turndown": "^7.2.0"
+	},
+	"devDependencies": {
+		"@types/markdown-it": "^14.1.2",
+		"@types/node": "^22.10.2",
+		"@types/turndown": "^5.0.5",
+		"tsx": "^4.19.2",
+		"typescript": "^5.7.2"
+	}
+}
