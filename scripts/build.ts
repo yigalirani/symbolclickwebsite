@@ -22,6 +22,8 @@ interface FileHeader {
 	base?: string;
 	root?: string;
 	wrap?: string;
+	promo?: string;
+	promo_exclude?: string[];
 	overrides?: Record<string, Override>;
 }
 interface Page {
@@ -136,6 +138,8 @@ function render_page(page: Page, header: FileHeader, config: SiteConfig, nav: Na
 	if (page.wrap) {
 		body_html = "<div class='" + page.wrap + "'>" + body_html + "</div>";
 	}
+	const promo_excluded = header.promo_exclude !== undefined && header.promo_exclude.indexOf(page.heading) >= 0;
+	const promo_html = header.promo && !promo_excluded ? rewrite_links(header.promo) : "";
 	const lines = [
 		"<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">",
 		"<html>",
@@ -163,7 +167,7 @@ function render_page(page: Page, header: FileHeader, config: SiteConfig, nav: Na
 		"<div class=content>",
 		render_sidebar(nav, page.url),
 		"<div class=\"content_body\">",
-		"<div id='page'><h1>" + page.heading + "</h1>" + body_html + next_html + "</div>",
+		"<div id='page'><h1>" + page.heading + "</h1>" + promo_html + body_html + next_html + "</div>",
 		"<div class=copyright>" + config.copyright + "</div>",
 		"</div>",
 		"</div>",

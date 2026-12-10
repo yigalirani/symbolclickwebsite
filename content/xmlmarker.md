@@ -7,6 +7,14 @@ logo_style: left:690px;top:55px;
 base: /
 root: /index.htm
 wrap: textile
+promo: <div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it </li></ul></div>
+promo_exclude:
+  - Version 2.0 change log
+  - download
+  - version 2.2 is now available!
+  - Version 2.2 is now available!
+  - License agreement
+  - Software License agreement and disclaimer of warranty for XML Marker.
 overrides:
   The Icons:
     wrap: ''
@@ -30,8 +38,6 @@ overrides:
 
 ## XML Marker
 
-<div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
-
 XML Marker is an XML and JSON Editor that uses a synchronized table-tree-and-text display to show you both the hierarchical and the tabular nature of your XML data.
 
 It automatically produces a tabular display of any selected tag by collecting repeating attribute and tag names and then arranging them into columns. The result is a clutter-free and informative tabular display.
@@ -46,8 +52,6 @@ XML Marker have full internationalization support with both Unicode/utf-8 and co
 
 ## Quick start
 
-<div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
-
 **Quick start**  
 To get started, load an existing XML files, or type your own.
 
@@ -60,8 +64,6 @@ To get started, load an existing XML files, or type your own.
 -   Click on the [indent](indentation.htm) button to layout your XML in a prettier way.
 
 ## The Tree View
-
-<div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
 **The tree view**  
 XML Marker parses the text in the text editor according to the XML syntax rules. If the text is well-formed XML, and does not contain syntax errors, then XML Marker presents the resulting parse tree in the Tree View section of the display (the leftmost pane).
@@ -80,8 +82,6 @@ However, if you already have a valid tree view and than, by modifying the text, 
 
 ## The Icons
 
-<div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
-
 **The meaning of the different icons.**  
 XML Marker uses different icons to represent the different parts of the XML document. The Icons are used in the Tree View and in the Tree Selection Browser. The icons are summarized in following table:  
   
@@ -91,8 +91,6 @@ XML Marker uses different icons to represent the different parts of the XML docu
 *Table: the diffrent icons used in the tree view.*
 
 ## The Tree Selection Browser
-
-<div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
 **The Tree Selection Browser**  
 When you select an element in the tree view, XML Marker collects all the information contained in the corresponding XML element and presents it in the Tree Selection Browser (the right bottom pane). This scrollable window contains several text and graphic elements that are used to display this information:
@@ -139,8 +137,6 @@ For some XML files, the [subtags table](the_subtags_table.htm) may contain many 
 All minimization and restorations are animated. Arrow cell navigation skips minimized columns.
 
 ## The subtags table
-
-<div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
 **About tags, subtags and sub-subtags.**  
 We are about to use these (somewhat confusing) terms to refer to the different XML parts that are shown when you select a tag in the Tree View:
@@ -205,8 +201,6 @@ All the other types show the sub-subtag name together with the [appropriate icon
 
 ## Multiple occurrences.
 
-<div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
-
 **Sub-subtags with multiple occurrences.**  
 If a subtag contains more then one tag with the same name, then XML Marker shows the tag name and the number of occurrences. In the following screenshot, look for **person1 (2 occurrences)**:  
   
@@ -218,8 +212,6 @@ If a subtag contains more then one tag with the same name, then XML Marker shows
 Clicking the above multiply occurrences cell, will [highlight](color-coded_text_range_highlighting.htm) the text.
 
 ## Unique attributes and subtags.
-
-<div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
 **Unique attributes columns.**  
 Some XML texts have subtags with unique attribute names - the attribute name appear only in one of the subtags. XML Marker must create a separate column for each of these attributes. Each column has only one non-blank cell.  
@@ -247,8 +239,6 @@ Unique subtags works the same as unique attributes, except that the name of the 
 To turn on this feature, go to the options menu and select "unique consolidation". This will show a dialog that will let you allow this feature if it saves more then a set number of columns. Note that this number works separately for unique attributes and unique subtags. The default value is 2.
 
 ## Syntax checking
-
-<div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
 **As you type syntax check.**  
 XML Marker constantly monitors your XML code for any syntax errors (It does not yet validate against DTD). When it finds an error, it highlights the exact location and nature of the error using an arrow-like red mark <img height="9" alt="" src="../assets/red_arrow.gif" width="16" border="0">:  
@@ -286,8 +276,6 @@ The error tree still shows, but when selecting it, the tree selection pane will 
 
 ## Tools to modify xml.
 
-<div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
-
 **Use the table views**  
 You can use the table view to modify attributes names, attribute values, and character data. To do this, click on an entry on the table view and type the new value. You can also edit by right clicking and selecting “Edit using editor”.
 
@@ -309,8 +297,6 @@ To select an XML section, right click the appropriate entry in the tree or table
 
 ## Color-coded text range highlighting
 
-<div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
-
 **Color-coded text range highlighting**  
 Clicking an element in the tree will highlight its XML section using a light blue background color surrounded with a dark blue line. Likewise, clicking a cell in the table view, will highlight the selection in a light yellow color (also surrounded with dark line).  
   
@@ -320,8 +306,6 @@ Both selections are visible at the same time. If the table view cell is a [multi
 *Screenshot: Color-coded text range highlighting*
 
 ## Navigation
-
-<div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
 **Navigation using the Tree View**  
 XML Marker let you navigate your xml text using the tree view. Just click the appropriate tree branch.  
@@ -360,8 +344,6 @@ In the following screenshot, taken after a drill up operation, the "amount" cell
 
 ## Indentation
 
-<div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
-
 **Indentation**  
 The indentation function inserts (and removes) spaces and new line characters to make your XML code appear better and more readable. This function relays on the hierarchal nature of your xml.  
   
@@ -384,8 +366,6 @@ The following screenshot shows the indent options dialog:
 
 ## The Table Selection Browser
 
-<div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
-
 **The Table Selection Browser**  
 This is an optional window - you can turn in on or off from the view menu. This window gives you more information about the selected cell in the Tree View Browser. If the selected cell contains text only, then this browser will use its entire window to show the ext, so you can easily read it:  
   
@@ -399,8 +379,6 @@ If the selected cell contains more then text, for example, an XML tag, then the 
 *Screenshot: Unique attribute cell is expanded.*
 
 ## DTD support
-
-<div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
 **DTD support**  
 The current version of XML Maker offers a limited DTD and schema support. It allows you to browse the physical layout of DTD and schema, but does yet validate against them, or offers help building DTD-conformant files.  
@@ -424,8 +402,6 @@ You can alternate between the two syntaxes for the document that you are editing
 
 ## Limitations - please read.
 
-<div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
-
 XML Marker is very good at what it does, which is source-level XML editing, but it has some important limitations:
 
 -   No printing.
@@ -437,8 +413,6 @@ XML Marker is very good at what it does, which is source-level XML editing, but 
 We are planning to address these limitations the next versions.
 
 ## Use Cases
-
-<div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
 **XML Marker as an XML Log File viewer.**  
 Use XML marker together with XML log files as a debugging tool to your computer programs.

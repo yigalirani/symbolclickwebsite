@@ -87,6 +87,8 @@ Header keys:
 | `base`         | URL directory for the pages of this file (e.g. `/numericbase/`) |
 | `root`         | URL of the first page (the section landing page)            |
 | `wrap`         | content wrapper class (`textile`/`buy`) for table styling   |
+| `promo`        | reusable HTML block injected after each page `<h1>` (optional) |
+| `promo_exclude`| page titles that should not show `promo` (optional)         |
 | `overrides`    | per-page exceptions, keyed by the `##` title (optional)     |
 
 The few pages whose URL/title do not follow the rule (for example the old

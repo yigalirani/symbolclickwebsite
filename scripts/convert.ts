@@ -21,6 +21,7 @@ interface PageMeta {
 	next: string;
 	next_label: string;
 	wrap: string;
+	promo: string;
 }
 const cache_assets = path.resolve(process.cwd(), ".cache", "assets");
 const content_dir = path.resolve(process.cwd(), "content");
@@ -104,6 +105,9 @@ function extract_page(html: string, url: string): PageMeta & { body: string } {
 	clone.find(".comment_line, .comment, .toc_box_next_link, .copyright").remove();
 	clone.find("a[href*='user.php']").remove();
 	clone.find("script, style").remove();
+	const promo_el = clone.find("div.promo").first();
+	const promo = promo_el.length > 0 ? collapse($.html(promo_el)).replace(/> </g, "><") : "";
+	promo_el.remove();
 	const page_dir = dir_of(url);
 	clone.find("img").each(function rewrite_img() {
 		const el = $(this);
@@ -147,6 +151,7 @@ function extract_page(html: string, url: string): PageMeta & { body: string } {
 		next,
 		next_label,
 		wrap,
+		promo,
 		body: md
 	};
 }
@@ -282,6 +287,20 @@ function render_file(pages: (PageMeta & { body: string })[]): string {
 	const file_wrap = most_common(pages.map(function get_wrap(page) { return page.wrap; }));
 	if (file_wrap) {
 		header.wrap = file_wrap;
+	}
+	const file_promo = most_common(pages.map(function get_promo(page) { return page.promo; }));
+	if (file_promo) {
+		header.promo = file_promo;
+		const promo_exclude = pages
+			.filter(function without_promo(page) {
+				return page.promo !== file_promo;
+			})
+			.map(function heading_of(page) {
+				return page.heading;
+			});
+		if (promo_exclude.length > 0) {
+			header.promo_exclude = promo_exclude;
+		}
 	}
 	const overrides: Record<string, Record<string, string>> = {};
 	pages.forEach(function find_override(page, index) {
