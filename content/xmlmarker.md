@@ -1,17 +1,34 @@
-## XML Marker
-
 ```meta
-url: /index.htm
-title: XML Marker Free XML Editor and Json Editor - XML Marker
+title_prefix: XML Marker Free XML Editor and Json Editor
 description: A fast and easy source-level XML and Json Editor, XML Marker uses a combination of syntax-highlighting editor, tree view, and table views to help you get a better insight to your XML code
 keywords: XML,XML Editor,shareware, download, software, XML Format,free, freeware.Json
-section: /index.htm
-wrap: textile
 logo: /marker2_logo.png
 logo_style: left:690px;top:55px;
-next: /quick_start.htm
-next_label: Features
+base: /
+root: /index.htm
+wrap: textile
+overrides:
+  The Icons:
+    wrap: ''
+  The subtags table:
+    wrap: ''
+  Version 2.0 change log:
+    url: /xmlmarker2_whats_new.htm
+  version 2.2 is now available!:
+    url: /xmlmarker2_1_check_update.htm
+    title: SymbolClick - version 2.2 is now available!
+  Version 2.2 is now available!:
+    url: /xmlmarker2_check_update.htm
+    title: SymbolClick - Version 2.2 is now available!
+  License agreement:
+    url: /xmlmarker2_license.htm
+    title: SymbolClick - License agreement
+  Software License agreement and disclaimer of warranty for XML Marker.:
+    url: /xmlmarker_1_1_license.html
+    title: Software License agreement and disclaimer of warranty for XML Marker.
 ```
+
+## XML Marker
 
 <div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
@@ -29,19 +46,6 @@ XML Marker have full internationalization support with both Unicode/utf-8 and co
 
 ## Quick start
 
-```meta
-url: /quick_start.htm
-title: XML Marker Free XML Editor and Json Editor - Quick start
-description: A fast and easy source-level XML and Json Editor, XML Marker uses a combination of syntax-highlighting editor, tree view, and table views to help you get a better insight to your XML code
-keywords: XML,XML Editor,shareware, download, software, XML Format,free, freeware.Json
-section: /index.htm
-wrap: textile
-logo: /marker2_logo.png
-logo_style: left:690px;top:55px;
-next: /the_tree_view.htm
-next_label: The Tree View
-```
-
 <div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
 **Quick start**  
@@ -56,19 +60,6 @@ To get started, load an existing XML files, or type your own.
 -   Click on the [indent](indentation.htm) button to layout your XML in a prettier way.
 
 ## The Tree View
-
-```meta
-url: /the_tree_view.htm
-title: XML Marker Free XML Editor and Json Editor - The Tree View
-description: A fast and easy source-level XML and Json Editor, XML Marker uses a combination of syntax-highlighting editor, tree view, and table views to help you get a better insight to your XML code
-keywords: XML,XML Editor,shareware, download, software, XML Format,free, freeware.Json
-section: /index.htm
-wrap: textile
-logo: /marker2_logo.png
-logo_style: left:690px;top:55px;
-next: /the_icons.htm
-next_label: The Icons
-```
 
 <div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
@@ -89,18 +80,6 @@ However, if you already have a valid tree view and than, by modifying the text, 
 
 ## The Icons
 
-```meta
-url: /the_icons.htm
-title: XML Marker Free XML Editor and Json Editor - The Icons
-description: A fast and easy source-level XML and Json Editor, XML Marker uses a combination of syntax-highlighting editor, tree view, and table views to help you get a better insight to your XML code
-keywords: XML,XML Editor,shareware, download, software, XML Format,free, freeware.Json
-section: /index.htm
-logo: /marker2_logo.png
-logo_style: left:690px;top:55px;
-next: /the_tree_selection_browser.htm
-next_label: The Tree Selection Browser
-```
-
 <div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
 **The meaning of the different icons.**  
@@ -112,19 +91,6 @@ XML Marker uses different icons to represent the different parts of the XML docu
 *Table: the diffrent icons used in the tree view.*
 
 ## The Tree Selection Browser
-
-```meta
-url: /the_tree_selection_browser.htm
-title: XML Marker Free XML Editor and Json Editor - The Tree Selection Browser
-description: A fast and easy source-level XML and Json Editor, XML Marker uses a combination of syntax-highlighting editor, tree view, and table views to help you get a better insight to your XML code
-keywords: XML,XML Editor,shareware, download, software, XML Format,free, freeware.Json
-section: /index.htm
-wrap: textile
-logo: /marker2_logo.png
-logo_style: left:690px;top:55px;
-next: /the_subtags_table.htm
-next_label: The subtags table
-```
 
 <div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
@@ -173,18 +139,6 @@ For some XML files, the [subtags table](the_subtags_table.htm) may contain many 
 All minimization and restorations are animated. Arrow cell navigation skips minimized columns.
 
 ## The subtags table
-
-```meta
-url: /the_subtags_table.htm
-title: XML Marker Free XML Editor and Json Editor - The subtags table
-description: A fast and easy source-level XML and Json Editor, XML Marker uses a combination of syntax-highlighting editor, tree view, and table views to help you get a better insight to your XML code
-keywords: XML,XML Editor,shareware, download, software, XML Format,free, freeware.Json
-section: /index.htm
-logo: /marker2_logo.png
-logo_style: left:690px;top:55px;
-next: /multiple_occurrences.htm
-next_label: Multiple occurrences.
-```
 
 <div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
@@ -251,18 +205,6 @@ All the other types show the sub-subtag name together with the [appropriate icon
 
 ## Multiple occurrences.
 
-```meta
-url: /multiple_occurrences.htm
-title: XML Marker Free XML Editor and Json Editor - Multiple occurrences.
-description: A fast and easy source-level XML and Json Editor, XML Marker uses a combination of syntax-highlighting editor, tree view, and table views to help you get a better insight to your XML code
-keywords: XML,XML Editor,shareware, download, software, XML Format,free, freeware.Json
-section: /index.htm
-logo: /marker2_logo.png
-logo_style: left:690px;top:55px;
-next: /unique_attributes_and_subtags.htm
-next_label: Unique attributes and subtags.
-```
-
 <div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
 **Sub-subtags with multiple occurrences.**  
@@ -276,18 +218,6 @@ If a subtag contains more then one tag with the same name, then XML Marker shows
 Clicking the above multiply occurrences cell, will [highlight](color-coded_text_range_highlighting.htm) the text.
 
 ## Unique attributes and subtags.
-
-```meta
-url: /unique_attributes_and_subtags.htm
-title: XML Marker Free XML Editor and Json Editor - Unique attributes and subtags.
-description: A fast and easy source-level XML and Json Editor, XML Marker uses a combination of syntax-highlighting editor, tree view, and table views to help you get a better insight to your XML code
-keywords: XML,XML Editor,shareware, download, software, XML Format,free, freeware.Json
-section: /index.htm
-logo: /marker2_logo.png
-logo_style: left:690px;top:55px;
-next: /syntax_checking.htm
-next_label: Syntax checking
-```
 
 <div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
@@ -317,18 +247,6 @@ Unique subtags works the same as unique attributes, except that the name of the 
 To turn on this feature, go to the options menu and select "unique consolidation". This will show a dialog that will let you allow this feature if it saves more then a set number of columns. Note that this number works separately for unique attributes and unique subtags. The default value is 2.
 
 ## Syntax checking
-
-```meta
-url: /syntax_checking.htm
-title: XML Marker Free XML Editor and Json Editor - Syntax checking
-description: A fast and easy source-level XML and Json Editor, XML Marker uses a combination of syntax-highlighting editor, tree view, and table views to help you get a better insight to your XML code
-keywords: XML,XML Editor,shareware, download, software, XML Format,free, freeware.Json
-section: /index.htm
-logo: /marker2_logo.png
-logo_style: left:690px;top:55px;
-next: /tools_to_modify_xml.htm
-next_label: Tools to modify xml.
-```
 
 <div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
@@ -368,19 +286,6 @@ The error tree still shows, but when selecting it, the tree selection pane will 
 
 ## Tools to modify xml.
 
-```meta
-url: /tools_to_modify_xml.htm
-title: XML Marker Free XML Editor and Json Editor - Tools to modify xml.
-description: A fast and easy source-level XML and Json Editor, XML Marker uses a combination of syntax-highlighting editor, tree view, and table views to help you get a better insight to your XML code
-keywords: XML,XML Editor,shareware, download, software, XML Format,free, freeware.Json
-section: /index.htm
-wrap: textile
-logo: /marker2_logo.png
-logo_style: left:690px;top:55px;
-next: /color-coded_text_range_highlighting.htm
-next_label: Color-coded text range highlighting
-```
-
 <div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
 **Use the table views**  
@@ -404,18 +309,6 @@ To select an XML section, right click the appropriate entry in the tree or table
 
 ## Color-coded text range highlighting
 
-```meta
-url: /color-coded_text_range_highlighting.htm
-title: XML Marker Free XML Editor and Json Editor - Color-coded text range highlighting
-description: A fast and easy source-level XML and Json Editor, XML Marker uses a combination of syntax-highlighting editor, tree view, and table views to help you get a better insight to your XML code
-keywords: XML,XML Editor,shareware, download, software, XML Format,free, freeware.Json
-section: /index.htm
-logo: /marker2_logo.png
-logo_style: left:690px;top:55px;
-next: /navigation.htm
-next_label: Navigation
-```
-
 <div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
 **Color-coded text range highlighting**  
@@ -427,18 +320,6 @@ Both selections are visible at the same time. If the table view cell is a [multi
 *Screenshot: Color-coded text range highlighting*
 
 ## Navigation
-
-```meta
-url: /navigation.htm
-title: XML Marker Free XML Editor and Json Editor - Navigation
-description: A fast and easy source-level XML and Json Editor, XML Marker uses a combination of syntax-highlighting editor, tree view, and table views to help you get a better insight to your XML code
-keywords: XML,XML Editor,shareware, download, software, XML Format,free, freeware.Json
-section: /index.htm
-logo: /marker2_logo.png
-logo_style: left:690px;top:55px;
-next: /indentation.htm
-next_label: Indentation
-```
 
 <div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
@@ -479,18 +360,6 @@ In the following screenshot, taken after a drill up operation, the "amount" cell
 
 ## Indentation
 
-```meta
-url: /indentation.htm
-title: XML Marker Free XML Editor and Json Editor - Indentation
-description: A fast and easy source-level XML and Json Editor, XML Marker uses a combination of syntax-highlighting editor, tree view, and table views to help you get a better insight to your XML code
-keywords: XML,XML Editor,shareware, download, software, XML Format,free, freeware.Json
-section: /index.htm
-logo: /marker2_logo.png
-logo_style: left:690px;top:55px;
-next: /the_table_selection_browser.htm
-next_label: The Table Selection Browser
-```
-
 <div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
 **Indentation**  
@@ -515,18 +384,6 @@ The following screenshot shows the indent options dialog:
 
 ## The Table Selection Browser
 
-```meta
-url: /the_table_selection_browser.htm
-title: XML Marker Free XML Editor and Json Editor - The Table Selection Browser
-description: A fast and easy source-level XML and Json Editor, XML Marker uses a combination of syntax-highlighting editor, tree view, and table views to help you get a better insight to your XML code
-keywords: XML,XML Editor,shareware, download, software, XML Format,free, freeware.Json
-section: /index.htm
-logo: /marker2_logo.png
-logo_style: left:690px;top:55px;
-next: /dtd_support.htm
-next_label: DTD support
-```
-
 <div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
 **The Table Selection Browser**  
@@ -542,18 +399,6 @@ If the selected cell contains more then text, for example, an XML tag, then the 
 *Screenshot: Unique attribute cell is expanded.*
 
 ## DTD support
-
-```meta
-url: /dtd_support.htm
-title: XML Marker Free XML Editor and Json Editor - DTD support
-description: A fast and easy source-level XML and Json Editor, XML Marker uses a combination of syntax-highlighting editor, tree view, and table views to help you get a better insight to your XML code
-keywords: XML,XML Editor,shareware, download, software, XML Format,free, freeware.Json
-section: /index.htm
-logo: /marker2_logo.png
-logo_style: left:690px;top:55px;
-next: /limitations_-_please_read.htm
-next_label: Limitations - please read.
-```
 
 <div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
@@ -579,19 +424,6 @@ You can alternate between the two syntaxes for the document that you are editing
 
 ## Limitations - please read.
 
-```meta
-url: /limitations_-_please_read.htm
-title: XML Marker Free XML Editor and Json Editor - Limitations - please read.
-description: A fast and easy source-level XML and Json Editor, XML Marker uses a combination of syntax-highlighting editor, tree view, and table views to help you get a better insight to your XML code
-keywords: XML,XML Editor,shareware, download, software, XML Format,free, freeware.Json
-section: /index.htm
-wrap: textile
-logo: /marker2_logo.png
-logo_style: left:690px;top:55px;
-next: /use_cases.htm
-next_label: Use Cases
-```
-
 <div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
 XML Marker is very good at what it does, which is source-level XML editing, but it has some important limitations:
@@ -606,19 +438,6 @@ We are planning to address these limitations the next versions.
 
 ## Use Cases
 
-```meta
-url: /use_cases.htm
-title: XML Marker Free XML Editor and Json Editor - Use Cases
-description: A fast and easy source-level XML and Json Editor, XML Marker uses a combination of syntax-highlighting editor, tree view, and table views to help you get a better insight to your XML code
-keywords: XML,XML Editor,shareware, download, software, XML Format,free, freeware.Json
-section: /index.htm
-wrap: textile
-logo: /marker2_logo.png
-logo_style: left:690px;top:55px;
-next: /xmlmarker2_whats_new.htm
-next_label: Version 2.0 change log
-```
-
 <div class="promo"><b>The Latest version is 2.2</b><ul><li>See what is <a href="xmlmarker2_whats_new.htm">new</a><br></li><li><a href="download.htm">Download</a> it</li></ul></div>
 
 **XML Marker as an XML Log File viewer.**  
@@ -629,19 +448,6 @@ XML log files are easy to create and can capture in detail complicated internal 
 As simple as it sounds, this advice can save you countless hours of debugging. The current release of XML Marker can inspect more then one root XML tag so you can inspect XML log files that have constant appends.
 
 ## Version 2.0 change log
-
-```meta
-url: /xmlmarker2_whats_new.htm
-title: XML Marker Free XML Editor and Json Editor - Version 2.0 change log
-description: A fast and easy source-level XML and Json Editor, XML Marker uses a combination of syntax-highlighting editor, tree view, and table views to help you get a better insight to your XML code
-keywords: XML,XML Editor,shareware, download, software, XML Format,free, freeware.Json
-section: /index.htm
-wrap: textile
-logo: /marker2_logo.png
-logo_style: left:690px;top:55px;
-next: /download.htm
-next_label: download
-```
 
 **February 28, 2013: Version 2.2**  
 Maintenance version with the following changes:
@@ -713,17 +519,6 @@ The complete list of changes is after the break..
 
 ## download
 
-```meta
-url: /download.htm
-title: XML Marker Free XML Editor and Json Editor - download
-description: A fast and easy source-level XML and Json Editor, XML Marker uses a combination of syntax-highlighting editor, tree view, and table views to help you get a better insight to your XML code
-keywords: XML,XML Editor,shareware, download, software, XML Format,free, freeware.Json
-section: /index.htm
-wrap: textile
-logo: /marker2_logo.png
-logo_style: left:690px;top:55px;
-```
-
 **Current version**  
 **XML Marker version 2.2**  
 
@@ -770,12 +565,6 @@ logo_style: left:690px;top:55px;
 
 ## version 2.2 is now available!
 
-```meta
-url: /xmlmarker2_1_check_update.htm
-title: SymbolClick - version 2.2 is now available!
-wrap: textile
-```
-
 **February 28, 2013: Version 2.2**  
 Maintenance version with the following changes:
 
@@ -787,12 +576,6 @@ Maintenance version with the following changes:
 (See complete change [log](xmlmarker2_whats_new.htm))
 
 ## Version 2.2 is now available!
-
-```meta
-url: /xmlmarker2_check_update.htm
-title: SymbolClick - Version 2.2 is now available!
-wrap: textile
-```
 
 (Version 2.2 is the latest version. See change [log](xmlmarker2_whats_new.htm))
 
@@ -820,13 +603,6 @@ Maintenance version with the following bug fixes:
 11.  Fixed confusing behavior when hovering over the error mark
 
 ## License agreement
-
-```meta
-url: /xmlmarker2_license.htm
-title: SymbolClick - License agreement
-section: /buy.htm
-wrap: textile
-```
 
 **Software License agreement and disclaimer of warranty**  
 XML Marker 2.0 – August 2011  
@@ -881,11 +657,6 @@ The validity and interpretation of this Agreement shall be governed by the laws 
 You may not reverse engineer, modify, decompile, or disassemble the software, except and only to the extent that such activity is expressly permitted by applicable law notwithstanding this limitation.
 
 ## Software License agreement and disclaimer of warranty for XML Marker.
-
-```meta
-url: /xmlmarker_1_1_license.html
-title: Software License agreement and disclaimer of warranty for XML Marker.
-```
 
 **Software License agreement and disclaimer of warranty**  
   

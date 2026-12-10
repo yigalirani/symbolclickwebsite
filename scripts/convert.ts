@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, copyFile
 import path from "node:path";
 import * as cheerio from "cheerio";
 import TurndownService from "turndown";
+import yaml from "js-yaml";
 interface NavNode {
 	href: string;
 	label: string;
@@ -201,31 +202,101 @@ function classify(url: string, section: string): string {
 	}
 	return "pages";
 }
-function render_block(page: PageMeta & { body: string }): string {
-	const lines = ["## " + page.heading, "", "```meta", "url: " + page.url, "title: " + page.title];
-	if (page.description) {
-		lines.push("description: " + page.description);
+function to_slug(title: string): string {
+	return title
+		.toLowerCase()
+		.replace(/['".,:;!?()[\]{}]/g, "")
+		.replace(/\s+/g, "_")
+		.replace(/[^a-z0-9_/-]/g, "")
+		.replace(/^_+|_+$/g, "");
+}
+function dir_of(url: string): string {
+	const idx = url.lastIndexOf("/");
+	return idx < 0 ? "/" : url.slice(0, idx + 1);
+}
+function most_common(values: string[]): string {
+	const counts = new Map<string, number>();
+	values.forEach(function count(value) {
+		counts.set(value, (counts.get(value) || 0) + 1);
+	});
+	let best = "";
+	let best_count = 0;
+	counts.forEach(function consider(count, value) {
+		if (count > best_count) {
+			best = value;
+			best_count = count;
+		}
+	});
+	return best;
+}
+function derive_prefix(pages: (PageMeta & { body: string })[]): string {
+	const candidates = pages.map(function candidate(page) {
+		const suffix = " - " + page.heading;
+		if (page.title.endsWith(suffix)) {
+			return page.title.slice(0, page.title.length - suffix.length);
+		}
+		return "";
+	});
+	return most_common(candidates);
+}
+function render_file(pages: (PageMeta & { body: string })[]): string {
+	const base = most_common(pages.map(function get_base(page) { return dir_of(page.url); })) || "/";
+	const root = pages[0].url;
+	const title_prefix = derive_prefix(pages);
+	const header: Record<string, unknown> = {};
+	if (title_prefix) {
+		header.title_prefix = title_prefix;
 	}
-	if (page.keywords) {
-		lines.push("keywords: " + page.keywords);
+	const description = most_common(pages.map(function get_desc(page) { return page.description; }));
+	if (description) {
+		header.description = description;
 	}
-	if (page.section) {
-		lines.push("section: " + page.section);
+	const keywords = most_common(pages.map(function get_keys(page) { return page.keywords; }));
+	if (keywords) {
+		header.keywords = keywords;
 	}
-	if (page.wrap) {
-		lines.push("wrap: " + page.wrap);
+	const logo = most_common(pages.map(function get_logo(page) { return page.logo; }));
+	if (logo) {
+		header.logo = logo;
 	}
-	if (page.logo) {
-		lines.push("logo: " + page.logo);
+	const logo_style = most_common(pages.map(function get_style(page) { return page.logo_style; }));
+	if (logo_style) {
+		header.logo_style = logo_style;
 	}
-	if (page.logo_style) {
-		lines.push("logo_style: " + page.logo_style);
+	header.base = base;
+	header.root = root;
+	const file_wrap = most_common(pages.map(function get_wrap(page) { return page.wrap; }));
+	if (file_wrap) {
+		header.wrap = file_wrap;
 	}
-	if (page.next) {
-		lines.push("next: " + page.next, "next_label: " + page.next_label);
+	const overrides: Record<string, Record<string, string>> = {};
+	pages.forEach(function find_override(page, index) {
+		const derived_url = index === 0 ? root : base + to_slug(page.heading) + ".htm";
+		const derived_title = title_prefix ? title_prefix + " - " + page.heading : page.heading;
+		const override: Record<string, string> = {};
+		if (page.url !== derived_url) {
+			override.url = page.url;
+		}
+		if (page.title !== derived_title) {
+			override.title = page.title;
+		}
+		if (page.wrap !== file_wrap && /<table[\s>]/i.test(page.body)) {
+			override.wrap = page.wrap;
+		}
+		if (Object.keys(override).length > 0) {
+			overrides[page.heading] = override;
+		}
+	});
+	if (Object.keys(overrides).length > 0) {
+		header.overrides = overrides;
 	}
-	lines.push("```", "", page.body, "");
-	return lines.join("\n");
+	let text = "```meta\n" + yaml.dump(header, { lineWidth: -1 }) + "```\n\n";
+	text += pages
+		.map(function render_page(page) {
+			return "## " + page.heading + "\n\n" + page.body + "\n";
+		})
+		.join("\n");
+	return text;
 }
 function main(): void {
 	const files = walk_files(cache_assets).filter(function is_html(file) {
@@ -281,8 +352,7 @@ function main(): void {
 	sort_group(groups.numericbase);
 	sort_group(groups.pages);
 	Object.keys(groups).forEach(function write_group(name) {
-		const text = groups[name].map(render_block).join("\n");
-		writeFileSync(path.join(content_dir, name + ".md"), text, "utf8");
+		writeFileSync(path.join(content_dir, name + ".md"), render_file(groups[name]), "utf8");
 	});
 	const nav_out: Record<string, NavNode> = {};
 	navs.forEach(function put_nav(node, href) {

@@ -1,17 +1,14 @@
-## Numericbase
-
 ```meta
-url: /numericbase/spreadsheet.htm
-title: NumericBase - Object Oriented Spreadsheet - Numericbase
+title_prefix: NumericBase - Object Oriented Spreadsheet
 description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
 keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-wrap: textile
 logo: /numericbase_logo.png
 logo_style: left:750px;top:50px;
-next: /numericbase/entering_data.htm
-next_label: Overview
+base: /numericbase/
+root: /numericbase/spreadsheet.htm
 ```
+
+## Numericbase
 
 NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object-oriented method replaces the repetitive-formula approach of other spreadsheets.
 
@@ -69,18 +66,6 @@ To get stated you can:
 
 ## Entering data
 
-```meta
-url: /numericbase/entering_data.htm
-title: NumericBase - Object Oriented Spreadsheet - Entering data
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/the_project_window.htm
-next_label: The project window
-```
-
 The basic building block of a NumericBase solution is a table. Initially, tables contains no information and therefore have a minimal view. You can add information to the table by clicking the desired cell and typing your data or formula - the table expands automatically to accommodate the new information.  
   
 <img height="300" src="adding_data.gif" width="480">  
@@ -105,18 +90,6 @@ The formula bar always shows the formula of the selected cell. You can also use 
 *Animated screenshot: using the formula bar.*
 
 ## The project window
-
-```meta
-url: /numericbase/the_project_window.htm
-title: NumericBase - Object Oriented Spreadsheet - The project window
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/the_base_row.htm
-next_label: The base row
-```
 
 **The project window**  
 The project window let you view and navigate your solution. It has two panes: the browser pane, and the data pane. The browser pane has a tree display that let you navigate your solution, and the data pane shows more information about the selected item of the browser pane.  
@@ -155,18 +128,6 @@ The "is visible" attribute, shown in the row view, let you hide the display of t
 
 ## The base row
 
-```meta
-url: /numericbase/the_base_row.htm
-title: NumericBase - Object Oriented Spreadsheet - The base row
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/overriding_the_base_row.htm
-next_label: Overriding the base row
-```
-
 **Single formula controls a column**  
 A Formula located at the base row (the row labeled with the "base" icon<img border="0" src="base_icon.gif" width="18" height="16">), controls all the cells at the same column. In the following screenshot, the formula **\=amount/10** in the **tax** column sets the values of the cells across the column to be 10 percent of the corresponding values from the **amount** column.  
   
@@ -176,18 +137,6 @@ A Formula located at the base row (the row labeled with the "base" icon<img bord
 Note that the formula **\=amount/10** is the only formula at the column - all the other cells are controlled by this formula.
 
 ## Overriding the base row
-
-```meta
-url: /numericbase/overriding_the_base_row.htm
-title: NumericBase - Object Oriented Spreadsheet - Overriding the base row
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/color_coding.htm
-next_label: Color coding
-```
 
 **Overriding the base row**  
 A formula at the base row controls all the values of the column. You can override this behavior for a specific cell. To do this, you can type your overriding formula at the desired cell - see the following animated screenshot for an example.  
@@ -209,18 +158,6 @@ To remove this overriding formula, simply delete the formula from the cell - as 
 
 ## Color coding
 
-```meta
-url: /numericbase/color_coding.htm
-title: NumericBase - Object Oriented Spreadsheet - Color coding
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/hide_repeating_values.htm
-next_label: Hide Repeating values
-```
-
 **The three cell types.  
 **The structure of a NumericBase solution is determined by the formulas that resides in the cells of the solution. Cells can be:
 
@@ -239,18 +176,6 @@ Another color (yellow), is reserved to overridden columns in [instantiated table
 
 ## Hide Repeating values
 
-```meta
-url: /numericbase/hide_repeating_values.htm
-title: NumericBase - Object Oriented Spreadsheet - Hide Repeating values
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/the_summary_row.htm
-next_label: The summary row.
-```
-
 **hide repeating values.** If the formula at the base row is a constant value that does not change across the rows, then NumericBase only shows the value at the base row. All the values at the rows are replaced by "..." string. This is useful to give solutions a less cluttered appearance.  
   
 In the following screenshot, we have a column called **tax\_rate**. This column has a formula at the base row that is a constant value: **10**. because the formula at the base row is just a constant, the values at the data rows are hidden and replaced by three dots (...).  
@@ -267,18 +192,6 @@ In the following screenshot, we have a column called **tax\_rate**. This column 
 
 ## The summary row.
 
-```meta
-url: /numericbase/the_summary_row.htm
-title: NumericBase - Object Oriented Spreadsheet - The summary row.
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/sorting.htm
-next_label: Sorting
-```
-
 **The summary row.  
 **A cell at the summary row contains the numerical summary of all the cells at the same column.  The cell at the base row do not participate in the summary.  
   
@@ -294,18 +207,6 @@ If you want a calculation other than the numerical summary, you can enter a diff
 
 ## Sorting
 
-```meta
-url: /numericbase/sorting.htm
-title: NumericBase - Object Oriented Spreadsheet - Sorting
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/referring_to_other_cells.htm
-next_label: Referring to other cells
-```
-
 **Sorting**  
 You can sort by column, or by row number, by ctrl clicking (clicking while holding the ctrl key) the appropriate column header.  When sorting, the row numbers indicate the original order of the table. Note that some rows (the header row, the base row, the summary row, and the extra row (the one marked with asterisk \*), do not participate in the sort. This is because these rows have special meaning in the table.  
   
@@ -319,19 +220,6 @@ Sorting by row number is equivalent to not sorting at all and provides a conveni
 *Animated screenshot: cancel sorting.*
 
 ## Referring to other cells
-
-```meta
-url: /numericbase/referring_to_other_cells.htm
-title: NumericBase - Object Oriented Spreadsheet - Referring to other cells
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-wrap: textile
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/range_formula.htm
-next_label: Range formula
-```
 
 **Referring to other cells using column name.**  
 You can refer to other cells in the same row by specifying the column name.  
@@ -352,18 +240,6 @@ the column name and row number. This is done using the following syntax:
 For more information about referring to other cells, see the [more about referring to other cells](more_about_referring_to_other_cells.htm) page in the “more details” section.
 
 ## Range formula
-
-```meta
-url: /numericbase/range_formula.htm
-title: NumericBase - Object Oriented Spreadsheet - Range formula
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/circular_dependency.htm
-next_label: Circular dependency
-```
 
 **Range formula**  
 Range formulas let you generate a range of numbers using just one formula. The formula is placed at the base row and generate values across the rows of the table.  
@@ -388,18 +264,6 @@ If the temporary rows are no longer needed, then they are removed automatically.
 For more information about the range formula, see the [More about range formulas](more_about_range_formulas.htm) page in the "more details" section.
 
 ## Circular dependency
-
-```meta
-url: /numericbase/circular_dependency.htm
-title: NumericBase - Object Oriented Spreadsheet - Circular dependency
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/view_source.htm
-next_label: View source
-```
 
 **Circular dependency  
 **NumericBase treats circular dependency not as an error, but as a mean to create better solutions. A circular dependency happens when the formula controlling a cell refers, either directly or indirectly, to the same cell.  
@@ -444,18 +308,6 @@ The screenshot shows three conversion from three different scales. These convers
 
 ## View source
 
-```meta
-url: /numericbase/view_source.htm
-title: NumericBase - Object Oriented Spreadsheet - View source
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/using_more_than_one_table.htm
-next_label: Using more than one table
-```
-
 **View source  
 **NumericBase saves solutions in a human-readable text format. This format is called the "source code" of the solution, and you can view it to get a better understanding of the solution. To view the source code, either look at the a NumericBase solution file using a text editor, or use the "view source" feature. The view source feature is demonstrated in the following animated screenshot.  
   
@@ -494,18 +346,6 @@ For more information about the source code, see [The NumericBase Language](the_n
 
 ## Using more than one table
 
-```meta
-url: /numericbase/using_more_than_one_table.htm
-title: NumericBase - Object Oriented Spreadsheet - Using more than one table
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/import_export_and_delete.htm
-next_label: Import, export, and delete
-```
-
 **Using more than one table**  
 NumericBase let you define more than one table in a solution. To add tables to your solution, use the project window as shown in the following animated screenshot:  
   
@@ -521,18 +361,6 @@ The different tables in your solution can solve several unrelated problems, or w
 -   The [panel window](windowing_solution_layout.htm) can group together several tables in one display.
 
 ## Import, export, and delete
-
-```meta
-url: /numericbase/import_export_and_delete.htm
-title: NumericBase - Object Oriented Spreadsheet - Import, export, and delete
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/windowing_optimized_mode.htm
-next_label: Windowing Optimized Mode
-```
 
 **Import data from other applications**  
 NumericBase let you use the clipboard (the cut&paste mechanism) to copy data to and from other applications .  To import data to NumericBase, use your other application to copy the data to the clipboard, and then paste it into one of NumericBase's cells. The following animated screenshot shows copying data from another spreadsheet:  
@@ -558,18 +386,6 @@ Because the current version of NumericBase does not support selection of columns
 *Animated screenshot: deleting columns.*
 
 ## Windowing Optimized Mode
-
-```meta
-url: /numericbase/windowing_optimized_mode.htm
-title: NumericBase - Object Oriented Spreadsheet - Windowing Optimized Mode
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/windowing_solution_layout.htm
-next_label: Windowing Solution layout
-```
 
 **NumericBase as an MDI application**  
 Windowing of NumericBase is based on the MDI model (Multiple Document Interface) with some added features. These features are the "optimize mode" ,which is described in this section, and the "layouting a solution" ,which is described in the [next](windowing_solution_layout.htm) .  
@@ -604,18 +420,6 @@ To go back to optimized mode, you can press the "optimize" title bar button. The
 *Animated Screenshot: going back to optimized mode.*
 
 ## Windowing Solution layout
-
-```meta
-url: /numericbase/windowing_solution_layout.htm
-title: NumericBase - Object Oriented Spreadsheet - Windowing Solution layout
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/value_types.htm
-next_label: More details
-```
 
 **The panel window.  
 **The panel window let you layout, or group together,  related windows so they appear as one unit. To add a window containing the information you want to a panel window, simply drag and drop the window into the panel window. The dropped window will be docked in the panel window - see the following animated screenshot for an example.  
@@ -656,18 +460,6 @@ A docked Panel window is still functional - for example, you can still dock othe
 
 ## Value types
 
-```meta
-url: /numericbase/value_types.htm
-title: NumericBase - Object Oriented Spreadsheet - Value types
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/formula_terms.htm
-next_label: Formula terms
-```
-
 **The seven value types**  
 Values are the result of a formula evaluation. There are seven different types that are outlined in the following table. The table lists the names of the different types, their meaning, some special behavior, and also how they are displayed in the user interface.  
   
@@ -685,18 +477,6 @@ NumericBase sometimes needs to convert one type to another. This is done accordi
 *Table: Conversion table.*
 
 ## Formula terms
-
-```meta
-url: /numericbase/formula_terms.htm
-title: NumericBase - Object Oriented Spreadsheet - Formula terms
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/formula_operators.htm
-next_label: Formula operators.
-```
 
 **Terms and operators.  
 **Formulas in NumericBase follow a specific syntax, which includes "terms" that are combined together using "operators" to form the formula.  
@@ -735,18 +515,6 @@ If the name is not a "simple name", then to use it in a formula, you need to enc
 This term let you use functions in your formulas. More about this subject in the [functions](functions.htm) page.
 
 ## Formula operators.
-
-```meta
-url: /numericbase/formula_operators.htm
-title: NumericBase - Object Oriented Spreadsheet - Formula operators.
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/the_if_operator.htm
-next_label: The if operator
-```
 
 **About operators.**  
 Operators specify the type of calculation that is performed on the terms of a formula. Each operator can combine a specific number of formula terms (called the operands of the operator). This number ranges from one, in the case of the "not" operator, to three, in the case of the "if" operator.  
@@ -814,18 +582,6 @@ Used to perform conditional calculations. More information about this operator i
 
 ## The if operator
 
-```meta
-url: /numericbase/the_if_operator.htm
-title: NumericBase - Object Oriented Spreadsheet - The if operator
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/operators_precedence.htm
-next_label: Operators precedence.
-```
-
 **The "if" operator.**  
 The basic syntax of the "if" operator has four elements that must appear in the following order:
 
@@ -857,18 +613,6 @@ Otherwise, the value of the this operator is the value of the formula in the "el
 
 ## Operators precedence.
 
-```meta
-url: /numericbase/operators_precedence.htm
-title: NumericBase - Object Oriented Spreadsheet - Operators precedence.
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/formula_appearance.htm
-next_label: Formula appearance.
-```
-
 **Operators precedence.**  
 Operators precedence is the order in which NumericBase performs operations in formulas.  
   
@@ -889,18 +633,6 @@ To change the order of evaluation, enclose the part of the formula to be calcula
 
 ## Formula appearance.
 
-```meta
-url: /numericbase/formula_appearance.htm
-title: NumericBase - Object Oriented Spreadsheet - Formula appearance.
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/formulas_with_errors.htm
-next_label: Formulas with errors
-```
-
 **Friendly formula appearance**  
 To allow easy entry of numeric and text constants, and to be compatible with existing spreadsheet functionality, the formula entry and display obey the following rules.  
 
@@ -916,18 +648,6 @@ The following table shows some examples for this.
 *Table: Examples for friendly formula appearance.*
 
 ## Formulas with errors
-
-```meta
-url: /numericbase/formulas_with_errors.htm
-title: NumericBase - Object Oriented Spreadsheet - Formulas with errors
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/row_names_and_column_numbers.htm
-next_label: Row Names and column numbers
-```
 
 **Formula with a syntax error**  
 A formula has a syntax error if it does not follow the syntax of a NumericBase formula. When you enter a formula with a syntax error, NumericBase sets the value of the corresponding cell to be an error value that indicate the exact type of the error.  
@@ -953,18 +673,6 @@ If you refer to a cell that contains an error value, then the value of the refer
 *Screenshot: Referring to a cell that contains error.*
 
 ## Row Names and column numbers
-
-```meta
-url: /numericbase/row_names_and_column_numbers.htm
-title: NumericBase - Object Oriented Spreadsheet - Row Names and column numbers
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/more_about_referring_to_other_cells.htm
-next_label: More about referring to other cells
-```
 
 **The opposite approach**  
 The most common way to refer to cells is by column name and row number. However, NumericBase also supports an opposite approach : using row names and column numbers. This is useful for such applications as [balance sheets](balance_sheet.htm).  
@@ -993,18 +701,6 @@ If your table contains a "special column" (either the [base column](the_base_rul
 *Screenshot: Column numbering starts after the rightmost special column.*
 
 ## More about referring to other cells
-
-```meta
-url: /numericbase/more_about_referring_to_other_cells.htm
-title: NumericBase - Object Oriented Spreadsheet - More about referring to other cells
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/the_base_rules.htm
-next_label: The base rules
-```
 
 **More about referring to other cells**  
 This page adds more details to the [referring to other cells](referring_to_other_cells.htm) page at the "overview" section.  
@@ -1072,18 +768,6 @@ If the name refers to an element at another object, as in: **Table.name\_at\_dif
 
 ## The base rules
 
-```meta
-url: /numericbase/the_base_rules.htm
-title: NumericBase - Object Oriented Spreadsheet - The base rules
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/more_about_range_formulas.htm
-next_label: More about range formulas
-```
-
 **The base rules.**  
 The base rules let you to use a single formula to control more than one cell. The chief base rule is called the base row, which is presented in [base row](the_base_row.htm) page. The two other base rules are the "[base column](the_base_rules.htm#base_col)" and the [base table](#base_table).  
   
@@ -1130,18 +814,6 @@ In some cases, more than one base rule is applicable for a cell. For example, a 
 4.  The same formula that control the corresponding cell at the base table. This priority is a recursive definition, because the formula controlling the base table is determined by the same rules.
 
 ## More about range formulas
-
-```meta
-url: /numericbase/more_about_range_formulas.htm
-title: NumericBase - Object Oriented Spreadsheet - More about range formulas
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/functions.htm
-next_label: Functions
-```
 
 **More about range formulas**  
 This page adds more details to the [range formula](range_formula.htm) page at the "overview" section.  
@@ -1238,18 +910,6 @@ We have included an example of such a decision table. It is showing a hypothetic
 
 ## Functions
 
-```meta
-url: /numericbase/functions.htm
-title: NumericBase - Object Oriented Spreadsheet - Functions
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/summary_functions.htm
-next_label: summary functions
-```
-
 **Functions  
 **NumericBase let you combine function calls in you formulas. You can either use the build-in functions, or create new ones yourself.   
   
@@ -1286,18 +946,6 @@ Some functions, such as **row** and **prev**, can not be calculated at the base 
 
 ## summary functions
 
-```meta
-url: /numericbase/summary_functions.htm
-title: NumericBase - Object Oriented Spreadsheet - summary functions
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/the_plot_and_collect_functions.htm
-next_label: The plot and collect functions
-```
-
 **Build in summary functions.**  
 The build-in summary functions let you perform a summary of all the data rows of a table. Each function gets a specific number of arguments, evaluates these arguments separately for each row, and performs some specific calculation on the results.  
   
@@ -1325,18 +973,6 @@ Other function like this is **mavg(values, num\_points)** , which let you produc
 
 ## The plot and collect functions
 
-```meta
-url: /numericbase/the_plot_and_collect_functions.htm
-title: NumericBase - Object Oriented Spreadsheet - The plot and collect functions
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/user_functions.htm
-next_label: User functions
-```
-
 **The plot and collect functions.**  
 The plot function scans the rows of the table and collect the numerical data to a create a plot. The function gets two arguments, the first for x values, and the second for y values.  
   
@@ -1351,18 +987,6 @@ The collect function let you combine several plots into one display. You can use
 *Screenshot: using the collect function*
 
 ## User functions
-
-```meta
-url: /numericbase/user_functions.htm
-title: NumericBase - Object Oriented Spreadsheet - User functions
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/the_find_function.htm
-next_label: The "find" function
-```
 
 **User functions**  
 NumericBase let you define your own functions. To do this, you need to add a new column and give it a name that can behave as a "function signature".  
@@ -1379,18 +1003,6 @@ For example, the following screenshot shows a user function named **func(x)**. T
 *Screenshot: using a user function*
 
 ## The "find" function
-
-```meta
-url: /numericbase/the_find_function.htm
-title: NumericBase - Object Oriented Spreadsheet - The "find" function
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/instantiated_tables.htm
-next_label: Instantiated tables
-```
 
 **The "find" function**  
 This function scans all the different rows of a table and returns a reference to the first row that matches a criteria. The criteria is a formula passed to this function as the only argument. The function evaluates the criteria formula in the context of the different rows, and return reference to the first row where the criteria evaluates to the "true" logical value (after [conversion](value_types.htm#convert), if necessary)  
@@ -1418,18 +1030,6 @@ To see more information about the row, click the row reference icon:
 *Animated Screenshot: clicking the row reference icon*
 
 ## Instantiated tables
-
-```meta
-url: /numericbase/instantiated_tables.htm
-title: NumericBase - Object Oriented Spreadsheet - Instantiated tables
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/the_numericbase_language.htm
-next_label: The NumericBase language
-```
 
 **Instantiated tables**  
 Instantiated tables let you use an existing table as function. You do this by instantiating (duplicating) an existing table, and then overriding some of the table cells to use the existing table functionally under different parameters.  
@@ -1481,18 +1081,6 @@ You can see the instantiated table in more details by clicking it's icon, as sho
 For a more elaborate example, see the [saving account scenarios](saving_account_scenarios.htm) example - note the formula **Table2(intrest:=interest)** at the tables column.
 
 ## The NumericBase language
-
-```meta
-url: /numericbase/the_numericbase_language.htm
-title: NumericBase - Object Oriented Spreadsheet - The NumericBase language
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/multiplication_table.htm
-next_label: Examples
-```
 
 **language basics**  
 NumericBase saves solutions using a human readable text format. This means that you can either create solution using the user interface of NumericBase, or construct them yourself using a text editor. You can also write programs in other languages that dynamically generate NumericBase solutions, just like a web site script dynamically generate web page using the text-based HTML format.  
@@ -1636,18 +1224,6 @@ Display definitions control the graphical layout of the solution. More documenta
 
 ## Multiplication table
 
-```meta
-url: /numericbase/multiplication_table.htm
-title: NumericBase - Object Oriented Spreadsheet - Multiplication table
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/saving_account.htm
-next_label: Saving Account
-```
-
 **Multiplication table**  
 This example shows a multiplication table that is implemented with only three formulas -two range formulas, and one calculation formula **\=x\*y.**  
   
@@ -1677,18 +1253,6 @@ You can change the multiplication table by changing the range formulas or the ca
 *Animated screenshot: changing from multiplication to addition*
 
 ## Saving Account
-
-```meta
-url: /numericbase/saving_account.htm
-title: NumericBase - Object Oriented Spreadsheet - Saving Account
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/saving_account_scenarios.htm
-next_label: Saving account scenarios
-```
 
 **Saving account  
 **This example shows the balance of an interest-carrying saving account. At the beginning of each year, the investor adds 1000 dollars the account, and at the end of each year, 10 percent interest is also added by the bank. The following screenshot shows a solution that tracks the balance of the account of  a period of 10 years.  
@@ -1722,18 +1286,6 @@ This increase is also visible in the chart, featured in the next screenshot.
 *Screenshot: chart of increased investment.*
 
 ## Saving account scenarios
-
-```meta
-url: /numericbase/saving_account_scenarios.htm
-title: NumericBase - Object Oriented Spreadsheet - Saving account scenarios
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/receipt.htm
-next_label: Receipt
-```
 
 **Different interest rates.**  
 This example shows what will happen to our saving account from the previous example, under different interest rate. Interest rate are ranging from 0 to 20 - we want to see the end balance in each case, and a plot of the balance.   
@@ -1786,18 +1338,6 @@ optimized(32,44) result(speculate[1].tables);
 
 ## Receipt
 
-```meta
-url: /numericbase/receipt.htm
-title: NumericBase - Object Oriented Spreadsheet - Receipt
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/decision_table.htm
-next_label: Decision table
-```
-
 **Receipt  
 **This solution shows a receipt for a car repair service. It includes 6 different items, each item has name and amount. The total due is shown at the bottom of the **amount** column and shows the numerical summary of the data of the column.  
   
@@ -1839,18 +1379,6 @@ optimized(14,40) result(Table1);
 
 ## Decision table
 
-```meta
-url: /numericbase/decision_table.htm
-title: NumericBase - Object Oriented Spreadsheet - Decision table
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/balance_sheet.htm
-next_label: Balance sheet
-```
-
 **Stock trading decision table.**  
 This example shows a decision table that helps a hypothetical stock trader make trading decisions. Our hypothetical trader believes that the sell/buy decisions should be made based on the trend of both the stock at question, and the market in general.  
   
@@ -1889,18 +1417,6 @@ optimized(40,40) project(Table1);
  *Listing: source code of the decision table example*
 
 ## Balance sheet
-
-```meta
-url: /numericbase/balance_sheet.htm
-title: NumericBase - Object Oriented Spreadsheet - Balance sheet
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/download_evaluation.htm
-next_label: Download
-```
 
 **Balance sheet**  
 The example show a balance sheet for a hypothetical company. It uses the name column to list the different balance items, and the base column to define the calculated items ( **gross profit**, **ebitida**, **ebit**, **pretax**, **income tax**, and **net income**). It is the only column that contain formulas.  
@@ -1947,18 +1463,6 @@ optimized(13,26) result(Table1);
 
 ## Download evaluation
 
-```meta
-url: /numericbase/download_evaluation.htm
-title: NumericBase - Object Oriented Spreadsheet - Download evaluation
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/version_history.htm
-next_label: Version history
-```
-
 **NumericBase version 1.1 evaluation**  
 
 <table cellspacing="1" cellpadding="3" bgcolor="#FFFFFF"><tbody><tr><td bgcolor="#E8E8FF">Click to download:</td><td bgcolor="#E8E8FF"><a href="nb11e.exe">nb11e.exe</a></td></tr><tr><td bgcolor="#E8E8FF">Size</td><td bgcolor="#E8E8FF">1,772,848 bytes</td></tr><tr><td bgcolor="#E8E8FF">Md5</td><td bgcolor="#E8E8FF">4E4D02D1EC4C87226221DCC8EA2ED2EA</td></tr><tr><td bgcolor="#E8E8FF">Release date:</td><td bgcolor="#E8E8FF">May 22, 2001</td></tr></tbody></table>
@@ -1972,18 +1476,6 @@ To install NumericBase on you computer, launch the downloaded file , and follow 
 
 ## Version history
 
-```meta
-url: /numericbase/version_history.htm
-title: NumericBase - Object Oriented Spreadsheet - Version history
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-next: /numericbase/frequently_asked_questions.htm
-next_label: Faq
-```
-
 **Version 1.1 evaluation.**  
 May 22, 2001. Evaluation version of NumericBase for windows 95 and up. This version adds an installation program, HTML documentation, and some minor bug changes. To download this version, click the following link: [http://NumericBase.com/nb11e.exe](nb11e.exe). File size: 1,772,848 Bytes  
   
@@ -1995,16 +1487,6 @@ This version does not have installation program. To run it, launch the downloade
 This version let you use NumericBase for 30 days for evaluation purposes. Any other use require purchasing of the full version. More details are in the License agreement : [NumericBase.com/eval-1-0/license.doc](eval-1-0/license.doc)
 
 ## Frequently asked questions
-
-```meta
-url: /numericbase/frequently_asked_questions.htm
-title: NumericBase - Object Oriented Spreadsheet - Frequently asked questions
-description: NumericBase is an experimental spreadsheet program with a unique method of creating solutions. This object oriented method replaces the repetitive-formula approach of other spreadsheets, letting you create better and more flexible solutions
-keywords: excel,free, shareware, spreadhsheet, object oriented, object oriented spreadhseet,repetitive formula,math, expression, formula, chart, plot, override, finance, example, download, software
-section: /numericbase/spreadsheet.htm
-logo: /numericbase_logo.png
-logo_style: left:750px;top:50px;
-```
 
 **Frequently asked questions**  
 [Is NumericBase intended to replace other spreadsheets?](#1)  

@@ -1,10 +1,14 @@
-## About
-
 ```meta
-url: /about.htm
-title: SymbolClick - About
+title_prefix: SymbolClick
+base: /
+root: /about.htm
 wrap: textile
+overrides:
+  Buy:
+    wrap: buy
 ```
+
+## About
 
 **Our address**
 
@@ -30,23 +34,9 @@ contactus@symbolclick.com
 
 ## Buy
 
-```meta
-url: /buy.htm
-title: SymbolClick - Buy
-section: /buy.htm
-wrap: buy
-```
-
 <table><tbody><tr><td><b>XML Marker version 2.0</b><br>Easily browse and edit xml files. Now with UTF, Json, non-collapsing tree, bookmarks and more.</td><td><div class="price">$125</div><a href="/mc2/cart.php?action=add&amp;product_id=1">Add to cart</a></td></tr><tr><td><b>XML Marker 2.0 Non Commercial license</b><br>A fully functional license for XML Marker for non-commercial use</td><td><div class="price">$50</div><a href="/mc2/cart.php?action=add&amp;product_id=2">Add to cart</a></td></tr></tbody></table>
 
 ## Pricing
-
-```meta
-url: /pricing.htm
-title: SymbolClick - Pricing
-section: /buy.htm
-wrap: textile
-```
 
 XML Marker 2.2 is licensed on either a per-user or per-workstation basis. A single user license covers one person using XML Marker on one to five workstations, or a single workstation accessed by multiple people.
 
@@ -78,12 +68,6 @@ XML Marker 2.0 includes a one year maintenance, which gives you priority support
 
 ## products
 
-```meta
-url: /products.htm
-title: SymbolClick - products
-wrap: textile
-```
-
 [**XML Marker**](index.htm)  
 A fast and easy source-level XML Editor, XML Marker uses a combination of syntax-highlighting editor, tree view, and table views to help you get a better insight to your XML code.
 
@@ -103,13 +87,6 @@ NumericBase is a spreadsheet program that has a unique object-oriented data mode
 An open source PHP script to easily browse SQL databases.
 
 ## Return Policy
-
-```meta
-url: /return_policy.htm
-title: SymbolClick - Return Policy
-section: /buy.htm
-wrap: textile
-```
 
 Symbol Click Software offers a 30-day fully functional trial of XML Marker for customers to have adequate opportunity to assess its value prior to purchase. Please use the trial period to ensure that the software will be compatible with your computer systems and satisfies your requirements before purchasing a license.
 

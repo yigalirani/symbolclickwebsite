@@ -36,43 +36,64 @@ rewritten to local paths.
 
 ## Editing content
 
-Each file contains many pages. A page starts with a level-2 markdown heading,
-followed by a ```meta block and then the body:
+Each file has **one** ```meta block at the top, then one page per `##` heading:
 
 ```
-## Quick start
-
 ```meta
-url: /quick_start.htm
-title: XML Marker Free XML Editor and Json Editor - Quick start
-description: ...
-keywords: ...
-section: /index.htm
+title_prefix: XML Marker Free XML Editor and Json Editor
+description: A fast and easy source-level XML and Json Editor...
+keywords: XML,XML Editor,shareware,...
 logo: /marker2_logo.png
 logo_style: left:690px;top:55px;
-next: /the_tree_view.htm
-next_label: The Tree View
+base: /
+root: /index.htm
+wrap: textile
+overrides:
+  Version 2.0 change log:
+    url: /xmlmarker2_whats_new.htm
+  License agreement:
+    url: /xmlmarker2_license.htm
+    title: SymbolClick - License agreement
 ```
+
+## XML Marker
+
+Page body in markdown...
+
+## Quick start
 
 Page body in markdown...
 ```
 
-Meta keys:
+Everything else is derived from the content:
 
-| key          | meaning                                                        |
-| ------------ | -------------------------------------------------------------- |
-| `url`        | output path (mirrors the original URL)                         |
-| `title`      | `<title>`                                                      |
-| `description`| `<meta name="Description">` (optional)                         |
-| `keywords`   | `<meta name="keywords">` (optional)                            |
-| `section`    | key in `content/nav.json` for the sidebar, or omit for none    |
-| `wrap`       | content wrapper class from the old site (`textile` / `buy`); drives table & block styling |
-| `logo`       | header page-logo image (optional)                              |
-| `logo_style` | inline style for the page logo (optional)                      |
-| `next` / `next_label` | "next page" link shown at the bottom (optional)        |
+| derived                    | from                                                       |
+| -------------------------- | ---------------------------------------------------------- |
+| URL                        | slug of the `##` title (`Quick start` -> `/quick_start.htm`); the first page uses `root` |
+| `<title>`                  | `title_prefix` + ` - ` + `##` title                        |
+| `description` / `keywords` | file header                                                |
+| page logo                  | file header                                                |
+| sidebar (toc box)          | `content/nav.json`, matched by URL                         |
+| "Next" link                | next entry in the nav order (`content/nav.json`)           |
 
-Raw HTML is allowed in the body (tables, image maps, code blocks), so complex
-layouts are preserved verbatim.
+Header keys:
+
+| key            | meaning                                                     |
+| -------------- | ----------------------------------------------------------- |
+| `title_prefix` | prefix used to build each page `<title>`                    |
+| `description`  | `<meta name="Description">`                                 |
+| `keywords`     | `<meta name="keywords">`                                    |
+| `logo` / `logo_style` | header page-logo image and its inline style          |
+| `base`         | URL directory for the pages of this file (e.g. `/numericbase/`) |
+| `root`         | URL of the first page (the section landing page)            |
+| `wrap`         | content wrapper class (`textile`/`buy`) for table styling   |
+| `overrides`    | per-page exceptions, keyed by the `##` title (optional)     |
+
+The few pages whose URL/title do not follow the rule (for example the old
+`index.htm`/`spreadsheet.htm` landing pages, the change-log pages and the
+license pages) are listed in `overrides`. Raw HTML is allowed in the body
+(tables, image maps, code blocks), so complex layouts are preserved verbatim.
+
 
 ### Top menu
 
