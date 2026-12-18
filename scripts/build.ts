@@ -2,6 +2,8 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, copyFile
 import path from "node:path";
 import MarkdownIt from "markdown-it";
 import yaml from "js-yaml";
+import beautifier from "js-beautify";
+const { html_beautify } = beautifier;
 interface NavNode {
 	href: string;
 	label: string;
@@ -175,7 +177,7 @@ function render_page(page: Page, header: FileHeader, config: SiteConfig, nav: Na
 		"</body>",
 		"</html>"
 	];
-	return lines.join("\n");
+	return html_beautify(lines.join("\n"), { indent_size: 2, end_with_newline: true });
 }
 function copy_dir(src: string, dest: string): void {
 	mkdirSync(dest, { recursive: true });
