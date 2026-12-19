@@ -29,6 +29,7 @@ export default defineConfig(
   },  
   {
     rules: { //after taking the most tstrict setting, opnioned relaxing
+      "no-useless-concat": "error",
       "@typescript-eslint/prefer-destructuring": ["error", {
         "object": true,
         "array": false

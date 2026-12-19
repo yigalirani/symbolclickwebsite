@@ -147,10 +147,7 @@ function render_embed(topic_id: number, title: string): string {
 	const src = `${forum_url}/embed/comments?topic_id=${topic_id}&full_app=true`;
 	const safe_title = title.replace(/"/g, "&quot;");
 	const script = `(function(){var frame=document.getElementById("discourse-embed-frame");if(!frame)return;window.addEventListener("message",function(event){if(event.origin!=="${forum_url}"||!event.data)return;if(event.data.type==="discourse-resize"&&event.data.height){frame.style.height=event.data.height+"px";return;}if(event.data.type==="discourse-scroll"&&event.data.top){var rect=frame.getBoundingClientRect();window.scrollTo(0,window.scrollY+rect.top+event.data.top);}});})();`;
-	return "<div class=\"discourse_embed\" style=\"clear:both;margin:0 -30px\">" +
-		"<iframe id=\"discourse-embed-frame\" src=\"" + src + "\" title=\"" + safe_title + "\" width=\"100%\" height=\"600\" frameborder=\"0\" scrolling=\"no\" loading=\"lazy\" style=\"width:100%;border:0;display:block;height:600px;overflow:hidden\"></iframe>" +
-		"</div>" +
-		"<script>" + script + "</script>";
+	return `<div class="discourse_embed" style="clear:both;margin:0 -30px"><iframe id="discourse-embed-frame" src="${src}" title="${safe_title}" width="100%" height="600" frameborder="0" scrolling="no" loading="lazy" style="width:100%;border:0;display:block;height:600px;overflow:hidden"></iframe></div><script>${script}</script>`;
 }
 function render_page(page: Page, header: FileHeader, config: SiteConfig, nav: NavNode | undefined, next: { url: string; label: string } | undefined, embed_topic_id: number | undefined): string {
 	const logo_html = header.logo

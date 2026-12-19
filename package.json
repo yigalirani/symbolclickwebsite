@@ -20,7 +20,8 @@
 	"scriptsmon": {
 		"build": [
 			"**/*.md",
-			"**/*.ts"
+			"**/*.ts",
+      "enbed.json"
 		],	
 		"eslint,tsc": [
 			"!types/**",
