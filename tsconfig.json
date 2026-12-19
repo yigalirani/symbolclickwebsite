@@ -19,5 +19,5 @@
 		"verbatimModuleSyntax": true,
 		"noEmit": true
 	},
-	"include": ["scripts/**/*.ts"]
+	"include": ["src/**/*.ts"]
 }

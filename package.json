@@ -8,9 +8,9 @@
 		"node": ">=22"
 	},
 	"scripts": {
-		"convert": "tsx scripts/convert.ts",
-		"build": "tsx scripts/build.ts",
-		"serve": "tsx scripts/serve.ts",
+		"convert": "tsx src/convert.ts",
+		"build": "tsx src/build.ts",
+		"serve": "tsx src/serve.ts",
 		"tsc": "tsc --noEmit"
 	},
 	"scriptsmon": {

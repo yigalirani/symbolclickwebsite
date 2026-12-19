@@ -13,10 +13,10 @@ content/pages.md          everything else (products, about, buy, pricing, licens
 content/nav.json          sidebar (toc box) trees, generated from the old site
 content/site.json         site settings and the top menu (easy to edit)
 assets/                    all images, css and binary downloads
-scripts/build.ts           markdown -> static HTML (the main build script)
-scripts/convert.ts         one-time importer: crawled HTML -> the 3 markdown files
-scripts/serve.ts           tiny static file server for previewing dist/
-tools/                     crawl/analysis helpers used during the conversion
+src/build.ts           markdown -> static HTML (the main build script)
+src/convert.ts         one-time importer: crawled HTML -> the 3 markdown files
+src/serve.ts           tiny static file server for previewing dist/
+src/*.mjs                  crawl/analysis helpers used during the conversion
 dist/                      generated output (git-ignored)
 ```
 
@@ -124,5 +124,5 @@ Add or remove entries to change the header menu.
 ## Re-importing from the old site
 
 `npm run convert` re-reads the crawled HTML in `.cache/assets` (produced by
-`tools/crawl.mjs`) and regenerates `content/*.md`, `content/nav.json` and
+`src/crawl.mjs`) and regenerates `content/*.md`, `content/nav.json` and
 `assets/`. You normally do not need to run it.
