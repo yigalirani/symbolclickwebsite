@@ -17,7 +17,7 @@ const types: Record<string, string> = {
 	".doc": "application/msword"
 };
 function resolve_file(url_path: string): string | undefined {
-	let rel = decodeURIComponent(url_path.split("?")[0]);
+	let rel = decodeURIComponent(url_path.split("?")[0] ?? "");
 	if (rel === "/" || rel === "") {
 		rel = "/index.htm";
 	}
@@ -53,5 +53,5 @@ const server = createServer(function handle(req, res) {
 	}
 });
 server.listen(port, function started() {
-	console.log("serving dist on http://localhost:" + port);
+	console.log(`serving dist on http://localhost:${port}`);
 });

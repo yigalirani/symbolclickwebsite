@@ -80,10 +80,14 @@ function make_turndown(): TurndownService {
 			);
 		},
 		replacement: function keep_block(_content, node) {
-			return "\n\n" + (node as unknown as { outerHTML: string }).outerHTML + "\n\n";
+			return `\n\n${(node as unknown as { outerHTML: string }).outerHTML}\n\n`;
 		}
 	});
 	return td;
+}
+function dir_of(url: string): string {
+	const idx = url.lastIndexOf("/");
+	return idx < 0 ? "/" : url.slice(0, idx + 1);
 }
 function extract_page(html: string, url: string): PageMeta & { body: string } {
 	const $ = cheerio.load(html);
@@ -120,7 +124,7 @@ function extract_page(html: string, url: string): PageMeta & { body: string } {
 			return;
 		}
 		const root_rel = src.startsWith("/") ? src : page_dir + src;
-		el.attr("src", "../assets" + root_rel.replace(/\/\.\//g, "/"));
+		el.attr("src", `../assets${root_rel.replace(/\/\.\//g, "/")}`);
 	});
 	const heading_el = clone.find("h1").first();
 	const heading = heading_el.length > 0 ? collapse(heading_el.text()) : title;
@@ -128,14 +132,14 @@ function extract_page(html: string, url: string): PageMeta & { body: string } {
 	const code_blocks: string[] = [];
 	clone.find("div.code, pre").each(function protect_code() {
 		const el = $(this);
-		const token = "RAWCODETOKEN" + code_blocks.length + "ENDTOKEN";
+		const token = `RAWCODETOKEN${code_blocks.length}ENDTOKEN`;
 		code_blocks.push($.html(el));
 		el.replaceWith(token);
 	});
 	const md = make_turndown()
 		.turndown(clone.html() || "")
 		.replace(/RAWCODETOKEN(\d+)ENDTOKEN/g, function restore_code(_match, index) {
-			return "\n\n" + code_blocks[Number(index)] + "\n\n";
+			return `\n\n${code_blocks[Number(index)]}\n\n`;
 		})
 		.replace(/\n{3,}/g, "\n\n")
 		.trim();
@@ -229,10 +233,6 @@ function to_slug(title: string): string {
 		.replace(/[^a-z0-9_/-]/g, "")
 		.replace(/^_+|_+$/g, "");
 }
-function dir_of(url: string): string {
-	const idx = url.lastIndexOf("/");
-	return idx < 0 ? "/" : url.slice(0, idx + 1);
-}
 function most_common(values: string[]): string {
 	const counts = new Map<string, number>();
 	values.forEach(function count(value) {
@@ -250,7 +250,7 @@ function most_common(values: string[]): string {
 }
 function derive_prefix(pages: (PageMeta & { body: string })[]): string {
 	const candidates = pages.map(function candidate(page) {
-		const suffix = " - " + page.heading;
+		const suffix = ` - ${page.heading}`;
 		if (page.title.endsWith(suffix)) {
 			return page.title.slice(0, page.title.length - suffix.length);
 		}
@@ -260,7 +260,7 @@ function derive_prefix(pages: (PageMeta & { body: string })[]): string {
 }
 function render_file(pages: (PageMeta & { body: string })[]): string {
 	const base = most_common(pages.map(function get_base(page) { return dir_of(page.url); })) || "/";
-	const root = pages[0].url;
+	const root = pages[0]?.url ?? "/";
 	const title_prefix = derive_prefix(pages);
 	const header: Record<string, unknown> = {};
 	if (title_prefix) {
@@ -304,8 +304,8 @@ function render_file(pages: (PageMeta & { body: string })[]): string {
 	}
 	const overrides: Record<string, Record<string, string>> = {};
 	pages.forEach(function find_override(page, index) {
-		const derived_url = index === 0 ? root : base + to_slug(page.heading) + ".htm";
-		const derived_title = title_prefix ? title_prefix + " - " + page.heading : page.heading;
+		const derived_url = index === 0 ? root : `${base + to_slug(page.heading)}.htm`;
+		const derived_title = title_prefix ? `${title_prefix} - ${page.heading}` : page.heading;
 		const override: Record<string, string> = {};
 		if (page.url !== derived_url) {
 			override.url = page.url;
@@ -323,10 +323,10 @@ function render_file(pages: (PageMeta & { body: string })[]): string {
 	if (Object.keys(overrides).length > 0) {
 		header.overrides = overrides;
 	}
-	let text = "```meta\n" + yaml.dump(header, { lineWidth: -1 }) + "```\n\n";
+	let text = `\`\`\`meta\n${yaml.dump(header, { lineWidth: -1 })}\`\`\`\n\n`;
 	text += pages
 		.map(function render_page(page) {
-			return "## " + page.heading + "\n\n" + page.body + "\n";
+			return `## ${page.heading}\n\n${page.body}\n`;
 		})
 		.join("\n");
 	return text;
@@ -338,7 +338,7 @@ function main(): void {
 	const pages: (PageMeta & { body: string })[] = [];
 	const navs = new Map<string, NavNode>();
 	files.forEach(function convert_file(file) {
-		const url = "/" + path.relative(cache_assets, file).split(path.sep).join("/");
+		const url = `/${path.relative(cache_assets, file).split(path.sep).join("/")}`;
 		const html = readFileSync(file, "utf8");
 		const parsed = extract_page(html, url);
 		pages.push(parsed);
@@ -356,7 +356,9 @@ function main(): void {
 	mkdirSync(content_dir, { recursive: true });
 	const groups: Record<string, (PageMeta & { body: string })[]> = { xmlmarker: [], numericbase: [], pages: [] };
 	pages.forEach(function group_page(page) {
-		groups[classify(page.url, page.section)].push(page);
+		const group = groups[classify(page.url, page.section)];
+		if (group)
+			group.push(page);
 	});
 	const order_map = new Map<string, number>();
 	const order: string[] = [];
@@ -381,11 +383,14 @@ function main(): void {
 			return a.url < b.url ? -1 : 1;
 		});
 	}
-	sort_group(groups.xmlmarker);
-	sort_group(groups.numericbase);
-	sort_group(groups.pages);
+	sort_group(groups.xmlmarker!);
+	sort_group(groups.numericbase!);
+	sort_group(groups.pages!);
 	Object.keys(groups).forEach(function write_group(name) {
-		writeFileSync(path.join(content_dir, name + ".md"), render_file(groups[name]), "utf8");
+		const group = groups[name];
+		if (!group)
+			return;
+		writeFileSync(path.join(content_dir, `${name}.md`), render_file(group), "utf8");
 	});
 	const nav_out: Record<string, NavNode> = {};
 	navs.forEach(function put_nav(node, href) {
@@ -403,6 +408,6 @@ function main(): void {
 		mkdirSync(path.dirname(dest), { recursive: true });
 		copyFileSync(file, dest);
 	});
-	console.log("converted " + pages.length + " pages into 3 markdown files");
+	console.log(`converted ${pages.length} pages into 3 markdown files`);
 }
 main();

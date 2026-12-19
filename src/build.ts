@@ -73,12 +73,12 @@ function parse_pages(text: string, header: FileHeader): Page[] {
 		}
 		const index = pages.length;
 		const lines = trimmed.split("\n");
-		const heading = lines[0].slice(3).trim();
+		const heading = (lines[0] ?? "").slice(3).trim();
 		const body = lines.slice(1).join("\n").trim();
 		const override = (header.overrides && header.overrides[heading]) || {};
 		const base = header.base || "/";
-		const derived_url = index === 0 && header.root ? header.root : base + to_slug(heading) + ".htm";
-		const derived_title = header.title_prefix ? header.title_prefix + " - " + heading : heading;
+		const derived_url = index === 0 && header.root ? header.root : `${base + to_slug(heading)}.htm`;
+		const derived_title = header.title_prefix ? `${header.title_prefix} - ${heading}` : heading;
 		pages.push({
 			heading,
 			url: override.url || derived_url,
@@ -94,7 +94,7 @@ function split_header(text: string): { header: FileHeader; rest: string } {
 	if (!match) {
 		return { header: {}, rest: text };
 	}
-	const header = (yaml.load(match[1]) || {}) as FileHeader;
+	const header = (yaml.load(match[1] ?? "") || {}) as FileHeader;
 	return { header, rest: text.slice(match[0].length) };
 }
 function rewrite_links(html: string): string {
@@ -104,10 +104,10 @@ function render_nav_items(nodes: NavNode[], current: string): string {
 	let out = "";
 	nodes.forEach(function render_node(node) {
 		const selected = node.href === current ? " class=toc_box_selected" : "";
-		const icon = node.icon ? "<img alt='' src='" + node.icon + "'>" : "";
-		out += "<li ><a" + selected + " href='" + node.href + "'>" + icon + "  " + node.label + "</a>\n";
+		const icon = node.icon ? `<img alt='' src='${node.icon}'>` : "";
+		out += `<li ><a${selected} href='${node.href}'>${icon}  ${node.label}</a>\n`;
 		if (node.children.length > 0) {
-			out += "<ul>\n" + render_nav_items(node.children, current) + "</ul>\n";
+			out += `<ul>\n${render_nav_items(node.children, current)}</ul>\n`;
 		}
 		out += "</li>\n";
 	});
@@ -119,7 +119,7 @@ function render_sidebar(nav: NavNode | undefined, current: string): string {
 	}
 	const selected = nav.href === current ? " class=toc_box_selected" : "";
 	let out = "<div class='sidebar'><div class=toc_box>\n";
-	out += "<h3><a" + selected + " href='" + nav.href + "'>" + nav.label + "</a></h3>\n<ul>\n";
+	out += `<h3><a${selected} href='${nav.href}'>${nav.label}</a></h3>\n<ul>\n`;
 	out += render_nav_items(nav.children, current);
 	out += "</ul>\n</div></div>";
 	return out;
@@ -127,7 +127,7 @@ function render_sidebar(nav: NavNode | undefined, current: string): string {
 function render_menu(config: SiteConfig): string {
 	return config.top_menu
 		.map(function render_item(item) {
-			return "<a href='" + item.href + "'>" + item.label + "</a>";
+			return `<a href='${item.href}'>${item.label}</a>`;
 		})
 		.join("");
 }
@@ -137,14 +137,16 @@ function load_embed_topics(): Map<string, number> {
 		return topics;
 	const raw = JSON.parse(readFileSync(embed_file, "utf8")) as Record<string, number>;
 	Object.keys(raw).forEach(function add_topic(url) {
-		topics.set(new URL(url).pathname, raw[url]);
+		const topic_id = raw[url];
+		if (topic_id !== undefined)
+			topics.set(new URL(url).pathname, topic_id);
 	});
 	return topics;
 }
 function render_embed(topic_id: number, title: string): string {
-	const src = forum_url + "/embed/comments?topic_id=" + topic_id + "&full_app=true";
+	const src = `${forum_url}/embed/comments?topic_id=${topic_id}&full_app=true`;
 	const safe_title = title.replace(/"/g, "&quot;");
-	const script = "(function(){var frame=document.getElementById(\"discourse-embed-frame\");if(!frame)return;window.addEventListener(\"message\",function(event){if(event.origin!==\"" + forum_url + "\"||!event.data)return;if(event.data.type===\"discourse-resize\"&&event.data.height){frame.style.height=event.data.height+\"px\";return;}if(event.data.type===\"discourse-scroll\"&&event.data.top){var rect=frame.getBoundingClientRect();window.scrollTo(0,window.scrollY+rect.top+event.data.top);}});})();";
+	const script = `(function(){var frame=document.getElementById("discourse-embed-frame");if(!frame)return;window.addEventListener("message",function(event){if(event.origin!=="${forum_url}"||!event.data)return;if(event.data.type==="discourse-resize"&&event.data.height){frame.style.height=event.data.height+"px";return;}if(event.data.type==="discourse-scroll"&&event.data.top){var rect=frame.getBoundingClientRect();window.scrollTo(0,window.scrollY+rect.top+event.data.top);}});})();`;
 	return "<div class=\"discourse_embed\" style=\"clear:both;margin:0 -30px\">" +
 		"<iframe id=\"discourse-embed-frame\" src=\"" + src + "\" title=\"" + safe_title + "\" width=\"100%\" height=\"600\" frameborder=\"0\" scrolling=\"no\" loading=\"lazy\" style=\"width:100%;border:0;display:block;height:600px;overflow:hidden\"></iframe>" +
 		"</div>" +
@@ -152,23 +154,23 @@ function render_embed(topic_id: number, title: string): string {
 }
 function render_page(page: Page, header: FileHeader, config: SiteConfig, nav: NavNode | undefined, next: { url: string; label: string } | undefined, embed_topic_id: number | undefined): string {
 	const logo_html = header.logo
-		? "<img src='" + header.logo + "' class='page_logo' style='" + (header.logo_style || "") + "' alt=''>"
+		? `<img src='${header.logo}' class='page_logo' style='${header.logo_style || ""}' alt=''>`
 		: "";
-	const next_html = next ? "<div class=toc_box_next_link><a href='" + next.url + "'>Next - " + next.label + "</a></div>" : "";
-	const description = header.description ? "<meta name='Description' content='" + header.description + "'>\n" : "";
-	const keywords = header.keywords ? "<meta name='keywords' content='" + header.keywords + "'>\n" : "";
+	const next_html = next ? `<div class=toc_box_next_link><a href='${next.url}'>Next - ${next.label}</a></div>` : "";
+	const description = header.description ? `<meta name='Description' content='${header.description}'>\n` : "";
+	const keywords = header.keywords ? `<meta name='keywords' content='${header.keywords}'>\n` : "";
 	let body_html = rewrite_links(md.render(page.body));
 	if (page.wrap) {
-		body_html = "<div class='" + page.wrap + "'>" + body_html + "</div>";
+		body_html = `<div class='${page.wrap}'>${body_html}</div>`;
 	}
 	const promo_excluded = header.promo_exclude !== undefined && header.promo_exclude.indexOf(page.heading) >= 0;
 	const promo_html = header.promo && !promo_excluded ? rewrite_links(header.promo) : "";
 	const embed_html = embed_topic_id !== undefined ? render_embed(embed_topic_id, page.heading) : "";
-	const page_block = "<div id='page'><h1>" + page.heading + "</h1>" + promo_html + body_html + next_html + "</div>";
-	const copyright_html = "<div class=copyright>" + config.copyright + "</div>";
+	const page_block = `<div id='page'><h1>${page.heading}</h1>${promo_html}${body_html}${next_html}</div>`;
+	const copyright_html = `<div class=copyright>${config.copyright}</div>`;
 	const content_body_html = embed_html
-		? "<div class=\"content_body\">" + page_block + "</div>" + embed_html + copyright_html
-		: "<div class=\"content_body\">" + page_block + copyright_html + "</div>";
+		? `<div class="content_body">${page_block}</div>${embed_html}${copyright_html}`
+		: `<div class="content_body">${page_block}${copyright_html}</div>`;
 	const lines = [
 		"<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">",
 		"<html>",
@@ -179,18 +181,17 @@ function render_page(page: Page, header: FileHeader, config: SiteConfig, nav: Na
 		"<meta http-equiv=Pragma CONTENT=no-cache>",
 		"<link rel=\"stylesheet\" href=\"/style2.css\" type=\"text/css\" media=\"screen\" >",
 		"<link rel=\"stylesheet\" href=\"https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css\" integrity=\"sha384-1q8mTJOASx8j1Au+a5WDVnPi2lkFfwwEAa8hDDdjZlpLegxhjVME1fgjWPGmkzs7\" crossorigin=\"anonymous\">",
-		"<script type=\"text/javascript\" src=\"/mc2/script.js\"></script>",
 		description + keywords,
-		"<title>" + page.title + "</title>",
+		`<title>${page.title}</title>`,
 		"</head>",
 		"<body>",
 		"<div class=\"wrapper\">",
 		"<div class=\"header\">",
-		"<a href=" + config.header.cart_href + "><img class=shop_header_icon src=" + config.header.cart_icon + "></a>",
+		`<a href=${config.header.cart_href}><img class=shop_header_icon src=${config.header.cart_icon}></a>`,
 		logo_html,
-		"<div class=\"header_login\"><div class=header_login_internal><a href='" + config.header.login_href + "'>  " + config.header.login_label + "   </a></div></div>",
-		"<div class=header_logo><a href='/' ><img src='" + config.header.logo + "' alt=\"" + config.header.logo_alt + "\"></a></div>",
-		"<div class=\"header_menu\">" + render_menu(config) + "</div>",
+		`<div class="header_login"><div class=header_login_internal><a href='${config.header.login_href}'>  ${config.header.login_label}   </a></div></div>`,
+		`<div class=header_logo><a href='/' ><img src='${config.header.logo}' alt="${config.header.logo_alt}"></a></div>`,
+		`<div class="header_menu">${render_menu(config)}</div>`,
 		"<div class=header_bottom></div>",
 		"</div>",
 		"<div class=content>",
@@ -238,7 +239,10 @@ function build_nav_index(nav: Record<string, NavNode>): { order: string[]; label
 		});
 	}
 	Object.keys(nav).forEach(function walk_section(href) {
-		walk(nav[href], href);
+		const node = nav[href];
+		if (!node)
+			return;
+		walk(node, href);
 	});
 	return { order, labels, section_of };
 }
@@ -274,6 +278,6 @@ function main(): void {
 	if (existsSync(assets_dir)) {
 		copy_dir(assets_dir, dist_dir);
 	}
-	console.log("built " + all_pages.length + " pages into " + path.relative(root_dir, dist_dir));
+	console.log(`built ${all_pages.length} pages into ${path.relative(root_dir, dist_dir)}`);
 }
 main();
