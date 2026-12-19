@@ -52,6 +52,8 @@ const root_dir = process.cwd();
 const content_dir = path.join(root_dir, "content");
 const assets_dir = path.join(root_dir, "assets");
 const dist_dir = path.join(root_dir, "dist");
+const embed_file = path.join(root_dir, "embed.json");
+const forum_url = "https://forum.symbolclick.com";
 const md = new MarkdownIt({ html: true, linkify: false, typographer: false });
 function to_slug(title: string): string {
 	return title
@@ -129,7 +131,26 @@ function render_menu(config: SiteConfig): string {
 		})
 		.join("");
 }
-function render_page(page: Page, header: FileHeader, config: SiteConfig, nav: NavNode | undefined, next: { url: string; label: string } | undefined): string {
+function load_embed_topics(): Map<string, number> {
+	const topics = new Map<string, number>();
+	if (!existsSync(embed_file))
+		return topics;
+	const raw = JSON.parse(readFileSync(embed_file, "utf8")) as Record<string, number>;
+	Object.keys(raw).forEach(function add_topic(url) {
+		topics.set(new URL(url).pathname, raw[url]);
+	});
+	return topics;
+}
+function render_embed(topic_id: number, title: string): string {
+	const src = forum_url + "/embed/comments?topic_id=" + topic_id + "&full_app=true";
+	const safe_title = title.replace(/"/g, "&quot;");
+	const script = "(function(){var frame=document.getElementById(\"discourse-embed-frame\");if(!frame)return;window.addEventListener(\"message\",function(event){if(event.origin!==\"" + forum_url + "\"||!event.data)return;if(event.data.type===\"discourse-resize\"&&event.data.height){frame.style.height=event.data.height+\"px\";return;}if(event.data.type===\"discourse-scroll\"&&event.data.top){var rect=frame.getBoundingClientRect();window.scrollTo(0,window.scrollY+rect.top+event.data.top);}});})();";
+	return "<div class=\"discourse_embed\" style=\"clear:both;margin:0 -30px\">" +
+		"<iframe id=\"discourse-embed-frame\" src=\"" + src + "\" title=\"" + safe_title + "\" width=\"100%\" height=\"600\" frameborder=\"0\" scrolling=\"no\" loading=\"lazy\" style=\"width:100%;border:0;display:block;height:600px;overflow:hidden\"></iframe>" +
+		"</div>" +
+		"<script>" + script + "</script>";
+}
+function render_page(page: Page, header: FileHeader, config: SiteConfig, nav: NavNode | undefined, next: { url: string; label: string } | undefined, embed_topic_id: number | undefined): string {
 	const logo_html = header.logo
 		? "<img src='" + header.logo + "' class='page_logo' style='" + (header.logo_style || "") + "' alt=''>"
 		: "";
@@ -142,6 +163,12 @@ function render_page(page: Page, header: FileHeader, config: SiteConfig, nav: Na
 	}
 	const promo_excluded = header.promo_exclude !== undefined && header.promo_exclude.indexOf(page.heading) >= 0;
 	const promo_html = header.promo && !promo_excluded ? rewrite_links(header.promo) : "";
+	const embed_html = embed_topic_id !== undefined ? render_embed(embed_topic_id, page.heading) : "";
+	const page_block = "<div id='page'><h1>" + page.heading + "</h1>" + promo_html + body_html + next_html + "</div>";
+	const copyright_html = "<div class=copyright>" + config.copyright + "</div>";
+	const content_body_html = embed_html
+		? "<div class=\"content_body\">" + page_block + "</div>" + embed_html + copyright_html
+		: "<div class=\"content_body\">" + page_block + copyright_html + "</div>";
 	const lines = [
 		"<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">",
 		"<html>",
@@ -168,10 +195,7 @@ function render_page(page: Page, header: FileHeader, config: SiteConfig, nav: Na
 		"</div>",
 		"<div class=content>",
 		render_sidebar(nav, page.url),
-		"<div class=\"content_body\">",
-		"<div id='page'><h1>" + page.heading + "</h1>" + promo_html + body_html + next_html + "</div>",
-		"<div class=copyright>" + config.copyright + "</div>",
-		"</div>",
+		content_body_html,
 		"</div>",
 		"</div>",
 		"</body>",
@@ -222,6 +246,7 @@ function main(): void {
 	const config = JSON.parse(readFileSync(path.join(content_dir, "site.json"), "utf8")) as SiteConfig;
 	const nav = JSON.parse(readFileSync(path.join(content_dir, "nav.json"), "utf8")) as Record<string, NavNode>;
 	const nav_index = build_nav_index(nav);
+	const embed_topics = load_embed_topics();
 	const files = ["xmlmarker.md", "numericbase.md", "pages.md"];
 	const all_pages: { page: Page; header: FileHeader }[] = [];
 	files.forEach(function read_file(name) {
@@ -244,7 +269,7 @@ function main(): void {
 		const position = nav_index.order.indexOf(page.url);
 		const next_url = position >= 0 && position + 1 < nav_index.order.length ? nav_index.order[position + 1] : "";
 		const next = next_url ? { url: next_url, label: nav_index.labels.get(next_url) || "" } : undefined;
-		write_page(page.url, render_page(page, header, config, nav_tree, next));
+		write_page(page.url, render_page(page, header, config, nav_tree, next, embed_topics.get(page.url)));
 	});
 	if (existsSync(assets_dir)) {
 		copy_dir(assets_dir, dist_dir);

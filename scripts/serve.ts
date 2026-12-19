@@ -2,7 +2,7 @@ import { createServer } from "node:http";
 import { readFileSync, statSync } from "node:fs";
 import path from "node:path";
 const root = path.join(process.cwd(), "dist");
-const port = Number(process.env.PORT || 3000);
+const port = Number(process.env.PORT || 80);
 const types: Record<string, string> = {
 	".html": "text/html; charset=utf-8",
 	".htm": "text/html; charset=utf-8",
