@@ -16,7 +16,6 @@ assets/                    all images, css and binary downloads
 src/build.ts           markdown -> static HTML (the main build script)
 src/convert.ts         one-time importer: crawled HTML -> the 3 markdown files
 src/serve.ts           tiny static file server for previewing dist/
-src/*.mjs                  crawl/analysis helpers used during the conversion
 dist/                      generated output (git-ignored)
 ```
 
@@ -123,6 +122,6 @@ Add or remove entries to change the header menu.
 
 ## Re-importing from the old site
 
-`npm run convert` re-reads the crawled HTML in `.cache/assets` (produced by
-`src/crawl.mjs`) and regenerates `content/*.md`, `content/nav.json` and
+`npm run convert` re-reads the crawled HTML in `.cache/assets` and
+regenerates `content/*.md`, `content/nav.json` and
 `assets/`. You normally do not need to run it.
