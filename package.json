@@ -11,12 +11,43 @@
 		"convert": "tsx src/convert.ts",
 		"build": "tsx src/build.ts",
 		"serve": "tsx src/serve.ts",
-		"tsc": "tsc --noEmit"
+		"tsc": "rm -rf types & node ./node_modules/typescript/bin/tsc --build",
+		"eslint": "eslint . --color ",
+		"oxlinttypeaware": "oxlint . --type-aware",
+		"oxlint": "oxlint ",
+		"biome": "biome lint --colors=force"
 	},
 	"scriptsmon": {
 		"build": [
 			"**/*.md",
 			"**/*.ts"
+		],	
+		"eslint,tsc": [
+			"!types/**",
+			"!types7/**",
+			"**/src/**/*.{ts,tsx}",
+			"**/build.ts",
+			"**/tsconfig.json",
+			"eslint.config.mjs",
+			"tsconfig.base.json"
+		],
+		"oxlint,oxlinttypeaware": [
+			"$eslint",
+			".oxlintrc.json"
+		],
+		"biome": [
+			"$eslint",
+			"biome.json"
+		],
+		"#dev": [
+			"eslint",
+			"tsc",
+			"oxlinttypeaware",
+			"biome",
+			"build",
+			"oxlint",
+			"biome2",
+			"vsce"
 		]
 	},
 	"dependencies": {
@@ -27,12 +58,21 @@
 		"turndown": "^7.2.0"
 	},
 	"devDependencies": {
+		"@biomejs/biome": "^2.4.13",
+		"@eslint/js": "^10",
 		"@types/js-beautify": "^1.14.3",
 		"@types/js-yaml": "^4.0.9",
 		"@types/markdown-it": "^14.1.2",
 		"@types/node": "^22.10.2",
 		"@types/turndown": "^5.0.5",
+		"eslint": "^10",
+		"eslint-import-resolver-typescript": "4.4.4",
+		"eslint-plugin-import-x": "4.16.2",
+		"globals": "^17.5.0",
+		"oxlint": "^1.61.0",
+		"oxlint-tsgolint": "^7.0.2001",
 		"tsx": "^4.19.2",
-		"typescript": "^5.7.2"
+		"typescript": "^6",
+		"typescript-eslint": "8.59.0"
 	}
 }
