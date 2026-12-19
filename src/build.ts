@@ -146,16 +146,63 @@ function load_embed_topics(): Map<string, number> {
 function render_embed(topic_id: number, title: string): string {
 	const src = `${forum_url}/embed/comments?topic_id=${topic_id}&full_app=true`;
 	const safe_title = title.replace(/"/g, "&quot;");
-	const script = `(function(){var frame=document.getElementById("discourse-embed-frame");if(!frame)return;window.addEventListener("message",function(event){if(event.origin!=="${forum_url}"||!event.data)return;if(event.data.type==="discourse-resize"&&event.data.height){frame.style.height=event.data.height+"px";return;}if(event.data.type==="discourse-scroll"&&event.data.top){var rect=frame.getBoundingClientRect();window.scrollTo(0,window.scrollY+rect.top+event.data.top);}});})();`;
-	return `<div class="discourse_embed" style="clear:both;margin:0 -30px"><iframe id="discourse-embed-frame" src="${src}" title="${safe_title}" width="100%" height="600" frameborder="0" scrolling="no" loading="lazy" style="width:100%;border:0;display:block;height:600px;overflow:hidden"></iframe></div><script>${script}</script>`;
+	return `<div class="discourse_embed" style="clear:both;margin:0 -30px">
+	<iframe
+		id="discourse-embed-frame"
+		src="${src}"
+		title="${safe_title}"
+		width="100%"
+		height="600"
+		frameborder="0"
+		scrolling="no"
+		loading="lazy"
+		style="width:100%;border:0;display:block;height:600px;overflow:hidden"
+	></iframe>
+</div>
+<script>
+	(function(){
+		var frame=document.getElementById("discourse-embed-frame");
+		if(!frame)return;
+		window.addEventListener("message",function(event){
+			if(event.origin!=="${forum_url}"||!event.data)return;
+			if(event.data.type==="discourse-resize"&&event.data.height){
+				frame.style.height=event.data.height+"px";
+				return;
+			}
+			if(event.data.type==="discourse-scroll"&&event.data.top){
+				var rect=frame.getBoundingClientRect();
+				window.scrollTo(0,window.scrollY+rect.top+event.data.top);
+			}
+		});
+	})();
+</script>`;
 }
 function render_page(page: Page, header: FileHeader, config: SiteConfig, nav: NavNode | undefined, next: { url: string; label: string } | undefined, embed_topic_id: number | undefined): string {
 	const logo_html = header.logo
-		? `<img src='${header.logo}' class='page_logo' style='${header.logo_style || ""}' alt=''>`
+		? `<img
+			src='${header.logo}'
+			class='page_logo'
+			style='${header.logo_style || ""}'
+			alt=''
+		>`
 		: "";
-	const next_html = next ? `<div class=toc_box_next_link><a href='${next.url}'>Next - ${next.label}</a></div>` : "";
-	const description = header.description ? `<meta name='Description' content='${header.description}'>\n` : "";
-	const keywords = header.keywords ? `<meta name='keywords' content='${header.keywords}'>\n` : "";
+	const next_html = next
+		? `<div class=toc_box_next_link>
+			<a href='${next.url}'>Next - ${next.label}</a>
+		</div>`
+		: "";
+	const description = header.description
+		? `<meta
+			name='Description'
+			content='${header.description}'
+		>\n`
+		: "";
+	const keywords = header.keywords
+		? `<meta
+			name='keywords'
+			content='${header.keywords}'
+		>\n`
+		: "";
 	let body_html = rewrite_links(md.render(page.body));
 	if (page.wrap) {
 		body_html = `<div class='${page.wrap}'>${body_html}</div>`;
@@ -163,43 +210,74 @@ function render_page(page: Page, header: FileHeader, config: SiteConfig, nav: Na
 	const promo_excluded = header.promo_exclude !== undefined && header.promo_exclude.indexOf(page.heading) >= 0;
 	const promo_html = header.promo && !promo_excluded ? rewrite_links(header.promo) : "";
 	const embed_html = embed_topic_id !== undefined ? render_embed(embed_topic_id, page.heading) : "";
-	const page_block = `<div id='page'><h1>${page.heading}</h1>${promo_html}${body_html}${next_html}</div>`;
+	const page_block = `<div id='page'>
+	<h1>${page.heading}</h1>
+	${promo_html}
+	${body_html}
+	${next_html}
+</div>`;
 	const copyright_html = `<div class=copyright>${config.copyright}</div>`;
 	const content_body_html = embed_html
-		? `<div class="content_body">${page_block}</div>${embed_html}${copyright_html}`
-		: `<div class="content_body">${page_block}${copyright_html}</div>`;
-	const lines = [
-		"<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">",
-		"<html>",
-		"<head>",
-		"<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" >",
-		"<meta http-equiv=expires content=-1>",
-		"<meta http-equiv=Cache-Control CONTENT=no-cache>",
-		"<meta http-equiv=Pragma CONTENT=no-cache>",
-		"<link rel=\"stylesheet\" href=\"/style2.css\" type=\"text/css\" media=\"screen\" >",
-		"<link rel=\"stylesheet\" href=\"https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css\" integrity=\"sha384-1q8mTJOASx8j1Au+a5WDVnPi2lkFfwwEAa8hDDdjZlpLegxhjVME1fgjWPGmkzs7\" crossorigin=\"anonymous\">",
-		description + keywords,
-		`<title>${page.title}</title>`,
-		"</head>",
-		"<body>",
-		"<div class=\"wrapper\">",
-		"<div class=\"header\">",
-		`<a href=${config.header.cart_href}><img class=shop_header_icon src=${config.header.cart_icon}></a>`,
-		logo_html,
-		`<div class="header_login"><div class=header_login_internal><a href='${config.header.login_href}'>  ${config.header.login_label}   </a></div></div>`,
-		`<div class=header_logo><a href='/' ><img src='${config.header.logo}' alt="${config.header.logo_alt}"></a></div>`,
-		`<div class="header_menu">${render_menu(config)}</div>`,
-		"<div class=header_bottom></div>",
-		"</div>",
-		"<div class=content>",
-		render_sidebar(nav, page.url),
-		content_body_html,
-		"</div>",
-		"</div>",
-		"</body>",
-		"</html>"
-	];
-	return html_beautify(lines.join("\n"), { indent_size: 2, end_with_newline: true });
+		? `<div class="content_body">
+			${page_block}
+		</div>
+		${embed_html}
+		${copyright_html}`
+		: `<div class="content_body">
+			${page_block}
+			${copyright_html}
+		</div>`;
+	return html_beautify(
+		`<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" >
+		<meta http-equiv=expires content=-1>
+		<meta http-equiv=Cache-Control CONTENT=no-cache>
+		<meta http-equiv=Pragma CONTENT=no-cache>
+		<link rel="stylesheet" href="/style2.css" type="text/css" media="screen" >
+		<link
+			rel="stylesheet"
+			href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css"
+			integrity="sha384-1q8mTJOASx8j1Au+a5WDVnPi2lkFfwwEAa8hDDdjZlpLegxhjVME1fgjWPGmkzs7"
+			crossorigin="anonymous"
+		>
+		${description}${keywords}
+		<title>${page.title}</title>
+	</head>
+	<body>
+		<div class="wrapper">
+			<div class="header">
+				<a href=${config.header.cart_href}>
+					<img
+						class=shop_header_icon
+						src=${config.header.cart_icon}
+					>
+				</a>
+				${logo_html}
+				<div class="header_login">
+					<div class=header_login_internal>
+						<a href='${config.header.login_href}'>  ${config.header.login_label}   </a>
+					</div>
+				</div>
+				<div class=header_logo>
+					<a href='/' ><img
+						src='${config.header.logo}'
+						alt="${config.header.logo_alt}"
+					></a>
+				</div>
+				<div class="header_menu">${render_menu(config)}</div>
+				<div class=header_bottom></div>
+			</div>
+			<div class=content>
+				${render_sidebar(nav, page.url)}
+				${content_body_html}
+			</div>
+		</div>
+	</body>
+</html>`,
+		{ indent_size: 2, end_with_newline: true }
+	);
 }
 function copy_dir(src: string, dest: string): void {
 	mkdirSync(dest, { recursive: true });
