@@ -1,0 +1,8 @@
+table Table1{
+  ~name:=!
+  ~base:=x*y!
+  y:=range 1 to 10!
+  <1>:={~name:="x",~base:=range 1 to 10,}
+}
+maximized result(Table1);
+//--end

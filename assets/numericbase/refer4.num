@@ -1,0 +1,7 @@
+table Table1{
+    foo:=!
+    !
+    <1>:={foo:=Table1,<2>:=foo,}
+}
+optimized(40,40) project(Table1);
+//--end

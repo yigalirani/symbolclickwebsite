@@ -1,5 +1,6 @@
 import { createServer } from "node:http";
 import { readFileSync, statSync } from "node:fs";
+import { spawn, type ChildProcess } from "node:child_process";
 import path from "node:path";
 const root = path.join(process.cwd(), "dist");
 const port = Number(process.env.PORT || 80);
@@ -16,6 +17,19 @@ const types: Record<string, string> = {
 	".zip": "application/zip",
 	".doc": "application/msword"
 };
+const nbase_children = new Map<string, ChildProcess>();
+function open_solution(file: string): void {
+	const existing = nbase_children.get(file);
+	if (existing && existing.exitCode === null) {
+		return;
+	}
+	const exe = path.join(process.cwd(), "nbase.exe");
+	const child = spawn(exe, [file], { detached: true, stdio: "ignore" });
+	child.on("error", function ignore_error() { nbase_children.delete(file); });
+	child.on("exit", function clear_child() { nbase_children.delete(file); });
+	child.unref();
+	nbase_children.set(file, child);
+}
 function resolve_file(url_path: string): string | undefined {
 	let rel = decodeURIComponent(url_path.split("?")[0] ?? "");
 	if (rel === "/" || rel === "") {
@@ -44,9 +58,17 @@ const server = createServer(function handle(req, res) {
 	}
 	try {
 		const data = readFileSync(file);
-		const type = types[path.extname(file).toLowerCase()] || "application/octet-stream";
-		res.writeHead(200, { "Content-Type": type });
+		const ext = path.extname(file).toLowerCase();
+		const type = types[ext] || "application/octet-stream";
+		const headers: Record<string, string> = { "Content-Type": type };
+		if (ext === ".num") {
+			headers["Content-Disposition"] = `attachment; filename="${path.basename(file)}"`;
+		}
+		res.writeHead(200, headers);
 		res.end(data);
+		if (ext === ".num" && req.method === "GET") {
+			open_solution(file);
+		}
 	} catch {
 		res.writeHead(404, { "Content-Type": "text/plain" });
 		res.end("Not found");

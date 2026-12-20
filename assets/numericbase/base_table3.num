@@ -1,0 +1,11 @@
+table Table1{
+  a:=10!
+  15!
+}
+table Table2 extends Table1{
+  b:=10!
+  a:=20!
+}
+optimized(40,40) result(Table1);
+optimized(40,40) result(Table2);
+//--end

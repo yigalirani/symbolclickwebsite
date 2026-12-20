@@ -1,0 +1,11 @@
+table Table1{
+  color:=!
+  amount:=!
+  !
+  <1>:={color:="green",amount:=10,<3>:=find(color="blue").amount,}
+  <2>:={color:="red",amount:=20,}
+  <3>:={color:="blue",amount:=30,}
+  <4>:={color:="yellow",amount:=40,}
+}
+optimized(40,40) result(Table1);
+//--end

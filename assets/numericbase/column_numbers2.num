@@ -1,0 +1,9 @@
+table Table1{
+    ~name:=!
+    !
+    ~base:=!
+    amount:=!
+    tax:=!
+}
+optimized(40,40) project(Table1);
+//--end

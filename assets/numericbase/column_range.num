@@ -1,0 +1,6 @@
+table Table1{
+    ~base:=!
+    <1>:={~base:=range 1 to 4,}
+}
+optimized(40,40) project(Table1);
+//--end

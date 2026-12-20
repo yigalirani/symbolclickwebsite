@@ -1,0 +1,14 @@
+table Table1{
+  trend:=!
+  market:=datarange trend!
+  stock:=datarange trend!
+  policy:=!
+  <1>:={trend:="up",}
+  <2>:={trend:="down",}
+  <3>:={trend:="same",}
+  <4>:={policy:="buy",}
+  <5>:={policy:="strong sell",}
+  <7>:={policy:="sell",}
+}
+optimized(40,40) project(Table1);
+//--end

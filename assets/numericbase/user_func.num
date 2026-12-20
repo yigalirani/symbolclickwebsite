@@ -1,0 +1,7 @@
+table Table1{
+  [func(x)]:=x*10!
+  func(45)!
+  <3>:={<1>:=x/2,}
+}
+optimized(40,40) project(Table1);
+//--end

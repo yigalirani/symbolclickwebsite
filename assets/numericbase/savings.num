@@ -1,0 +1,10 @@
+table Table2{
+  balance:=(prev+investment)*(1+interest/100)!
+  investment:=1000!
+  year:=range 1 to term!
+  interest:=10!
+  term:=10!
+  p:=plot(year,balance)!
+}
+optimized(60,60) result(Table2);
+//--end

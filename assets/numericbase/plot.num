@@ -1,0 +1,10 @@
+table Table1{
+  a:=!
+  <1>:={a:=23,}
+  <2>:={a:=4,}
+  <3>:={a:=34,}
+  <4>:={a:=33,}
+  <sum>:={a:=plot(row,a),}
+}
+optimized(40,40) result(Table1);
+//--end

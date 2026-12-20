@@ -1,0 +1,6 @@
+table Table1{
+  x:=range 1 to 8 step 1/11!
+  collect(plot(x,sin(x)),plot(x,cos(x)))!
+}
+optimized(40,40) result(Table1);
+//--end

@@ -1,0 +1,7 @@
+table Table1{
+ amount:=3!
+ <2>:={amount:=4,}
+ <sum>:={amount:=avg(amount),}
+}
+optimized(40,40) project(Table1);
+//--end

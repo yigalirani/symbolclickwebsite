@@ -1,0 +1,5 @@
+table Table1{
+    range 5 to 10!
+}
+optimized(40,40) project(Table1);
+//--end

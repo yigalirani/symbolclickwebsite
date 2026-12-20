@@ -1,0 +1,12 @@
+table Table1{
+    ~name:=!
+    quarter_1:=!
+    !
+    <1>:={~name:="expenses",quarter_1:=10,<2>:=quarter_1+10,}
+    <2>:={quarter_1:=expenses+5,}
+    <3>:={~name:="income",quarter_1:=20,<2>:=quarter_1[3]+10,}
+    <4>:={<2>:=income[2]+10,}
+    <5>:={quarter_1:=income@quarter_1+5,}
+}
+optimized(40,40) project(Table1);
+//--end

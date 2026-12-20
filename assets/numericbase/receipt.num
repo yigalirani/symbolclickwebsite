@@ -1,0 +1,12 @@
+table Table1{
+  ~name:=!
+  amount:=!
+  <1>:={~name:="assembly st",amount:=175,}
+  <2>:={~name:="fluid",amount:=20.25,}
+  <3>:={~name:="torque conv",amount:=265,}
+  <4>:={~name:="bushing kit",amount:=67.85,}
+  <5>:={~name:="labor remove reinstall",amount:=331,}
+  <6>:={~name:="labor trans rebuild",amount:=525,}
+}
+optimized(14,40) result(Table1);
+//--end

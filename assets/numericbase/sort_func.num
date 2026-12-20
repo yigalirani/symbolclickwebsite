@@ -1,0 +1,11 @@
+table Table1{
+  amount:=!
+  sort(amount)!
+  <1>:={amount:=34,}
+  <2>:={amount:=3,}
+  <3>:={amount:=234,}
+  <4>:={amount:=3,}
+  <5>:={amount:=23,}
+}
+optimized(40,40) project(Table1);
+//--end

@@ -1,0 +1,13 @@
+table Table1{
+  prev+10!
+  a:=row!
+  srand(a)!
+  if (a<4) then "good" else warning("too big")!
+  <1>:={}
+  <2>:={}
+  <3>:={}
+  <4>:={}
+  <5>:={}
+}
+optimized(40,40) result(Table1);
+//--end

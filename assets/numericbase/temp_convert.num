@@ -1,0 +1,6 @@
+table temp_convert{
+  Celsius:=(Fahrenheit-32)*5/9!
+  Fahrenheit:=(Celsius*9/5)+32!
+}
+optimized(40,40) result(temp_convert);
+//--end

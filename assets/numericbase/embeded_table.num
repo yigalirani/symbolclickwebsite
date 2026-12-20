@@ -1,0 +1,19 @@
+table Table1{
+    amount:=!
+    color:=!
+    column_3:=!
+    <1>:={amount:=23,color:="red",column_3:=Table2,}
+    <2>:={amount:=45,color:="greed",}
+    <3>:={amount:=34,color:="blue",}
+    <4>:={amount:=23,color:="yellow",}
+    <5>:={}
+    <6>:={}
+}
+table Table2{
+    amount:=!
+    color:=!
+    <1>:={amount:=3,color:="red",}
+    <2>:={amount:=5,color:="greed",}
+}
+optimized(40,40) project(Table1[1][2][2]);
+//--end

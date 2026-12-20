@@ -1,0 +1,9 @@
+table Table1{
+    column_1:=!
+    <1>:={column_1:=23,}
+    <2>:={column_1:=3,}
+    <3>:={column_1:=43,}
+    <4>:={column_1:=23,}
+}
+optimized(40,40) project(Table1);
+//--end

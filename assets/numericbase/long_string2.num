@@ -1,0 +1,9 @@
+table Table1{
+    amount:=!
+    <1>:={amount:=23,}
+    <2>:={amount:=45,}
+    <3>:={amount:=34,}
+    <4>:={amount:="using the formula bar to enter a long string",}
+}
+optimized(40,40) project(Table1);
+//--end

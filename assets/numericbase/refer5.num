@@ -1,0 +1,8 @@
+table Table1{
+    ~name:=!
+    ~base:=!
+    quarter_1:=100!
+    <1>:={~name:="expenses",~base:=10,quarter_1:=3,}
+}
+optimized(40,40) project(Table1);
+//--end

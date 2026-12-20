@@ -1,0 +1,20 @@
+table Table1{
+  ~name:=!
+  ~base:=!
+  [year 1]:=!
+  [year 2]:=!
+  <1>:={~name:="revenue",~base:=revenue[col-1]*1.1,[year 1]:=200,}
+  <2>:={~name:="cost of revenue",[year 1]:=50,[year 2]:=5,}
+  <3>:={~name:="gross profit",~base:=revenue-[cost of revenue],}
+  <5>:={~name:="operating expenses",[year 1]:=23,[year 2]:=12,}
+  <6>:={~name:="sg&a",[year 1]:=10,[year 2]:=34,}
+  <8>:={~name:="ebitda",~base:=[gross profit]-[sg&a]-[operating expenses],}
+  <9>:={~name:="d&a",[year 1]:=5,[year 2]:=34,}
+  <10>:={~name:="ebit",~base:=[ebitda]-[d&a],}
+  <11>:={~name:="interest expenses",[year 1]:=12,[year 2]:=4,}
+  <13>:={~name:="pretax",~base:=ebit-[interest expenses],}
+  <14>:={~name:="income tax",~base:=pretax*.35,}
+  <17>:={~name:="net income",~base:=pretax-[income tax],}
+}
+optimized(13,26) result(Table1);
+//--end

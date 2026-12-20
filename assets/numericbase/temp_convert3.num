@@ -1,0 +1,13 @@
+table temp_convert{
+  Celsius:=(Fahrenheit-32)*5/9!
+  Fahrenheit:=(Celsius*9/5)+32!
+}
+table Table1{
+  a:=!
+  <1>:={a:=temp_convert(Celsius:=0).Fahrenheit,}
+  <2>:={a:=temp_convert(Celsius:=0),}
+  <3>:={a:=prev.Fahrenheit,}
+}
+optimized(40,40) result(Table1);
+optimized(32,24) result(temp_convert);
+//--end

@@ -1,0 +1,17 @@
+table Table2{
+  balance:=(prev+investment)*(1+interest/100)!
+  investment:=1000!
+  year:=range 1 to term!
+  interest:=10!
+  term:=10!
+  p:=plot(year,balance)!
+}
+table speculate{
+  interest:=range 0 to 20 step 2!
+  tables:=Table2(interest:=interest)!
+  big_plot:=collect(tables.p)!
+  end_balance:=tables.balance[10]!
+}
+optimized(60,60) result(speculate);
+optimized(32,44) result(speculate[1].tables);
+//--end

@@ -1,0 +1,8 @@
+table Table1{
+    item~name:=!
+    <1>:={item~name:="income",}
+    <2>:={item~name:="expenses",}
+    <3>:={item~name:="profit",}
+}
+optimized(40,40) project(Table1);
+//--end

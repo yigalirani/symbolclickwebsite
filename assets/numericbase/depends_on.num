@@ -1,0 +1,6 @@
+table Table1{
+    val:=amount+10!
+    val+10!
+}
+optimized(40,40) project(Table1);
+//--end

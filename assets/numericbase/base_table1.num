@@ -1,0 +1,8 @@
+table Table1{
+  a:=10!
+  a+5!
+}
+table Table2 extends Table1{
+}
+optimized(40,40) project(Table1);
+//--end

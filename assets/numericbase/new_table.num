@@ -1,0 +1,12 @@
+table Table1{
+    amount:=!
+    tax:=amount/10!
+    <1>:={amount:=23,}
+    <2>:={amount:=32,}
+    <3>:={amount:=24,}
+    <4>:={amount:=22,}
+}
+table Table2{
+}
+optimized(40,40) project(Table2);
+//--end

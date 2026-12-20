@@ -24,9 +24,7 @@ screenshot, showing a portion of NumericBase display **(yellow notes are clickab
 
 <map name="signs"><br><area alt="The base row" coords="330,64,449,103" href="the_base_row.htm"><br><area alt="Overriding the base row" coords="331,122,453,183" href="overriding_the_base_row.htm"><br><area alt="Named columns" coords="182,3,288,27" href="entering_data.htm#naming_columns" shape="RECT"><br><area alt="Using the browser pane" coords="23,2,118,28" href="the_project_window.htm"><br><area alt="Color coding" coords="256,232,452,313" href="color_coding.htm"><br><area alt="Using more than on table" coords="92,231,196,252" href="using_more_than_one_table.htm"><br></map>  
 <img height="321" src="../assets/numericbase/intro_pic.gif" width="458" border="0" alt="" usemap="#signs">  
-*Screenshot: Illustration of NumericBase  
-features.  
-*
+*Screenshot: Illustration of NumericBase  features.* <a href="../assets/numericbase/intro_pic.num">Download solution (intro_pic.num)</a>
 
   
   
@@ -69,25 +67,25 @@ To get stated you can:
 The basic building block of a NumericBase solution is a table. Initially, tables contains no information and therefore have a minimal view. You can add information to the table by clicking the desired cell and typing your data or formula - the table expands automatically to accommodate the new information.  
   
 <img height="300" src="../assets/numericbase/adding_data.gif" width="480">  
-*Animated screenshot: adding data.*  
+*Animated screenshot: adding data.* <a href="../assets/numericbase/adding_data.num">Download solution (adding_data.num)</a>
   
 **Adding blank rows and columns.**  
 You can easily add blank rows and columns to a table by pressing the ENTER key at the "extra line" (the line labeled with asterisk), or pressing the TAB key at the rightmost column.  
   
 <img height="300" src="../assets/numericbase/adding_blank.gif" width="480">  
-*Animated screenshot: adding blank rows and columns.*  
+*Animated screenshot: adding blank rows and columns.* <a href="../assets/numericbase/adding_blank.num">Download solution (adding_blank.num)</a>
   
 **Naming columns**  
 You can name a column in the same way that you enter data - by clicking the column header and typing the name.  
   
 <img src="../assets/numericbase/naming_column.gif" width="480" height="300" border="0" alt="">  
-*Animated screenshot: naming a column.*  
+*Animated screenshot: naming a column.* <a href="../assets/numericbase/naming_column.num">Download solution (naming_column.num)</a>
   
 **Using the formula bar**  
 The formula bar always shows the formula of the selected cell. You can also use it to enter long formulas in a more convenient manner.  
   
 <img border="0" src="../assets/numericbase/long_string2.gif" width="480" height="300">  
-*Animated screenshot: using the formula bar.*
+*Animated screenshot: using the formula bar.* <a href="../assets/numericbase/long_string2.num">Download solution (long_string2.num)</a>
 
 ## The project window
 
@@ -95,36 +93,36 @@ The formula bar always shows the formula of the selected cell. You can also use 
 The project window let you view and navigate your solution. It has two panes: the browser pane, and the data pane. The browser pane has a tree display that let you navigate your solution, and the data pane shows more information about the selected item of the browser pane.  
   
 <img src="../assets/numericbase/the_project_window.gif" width="480" height="300" border="0" alt="">  
-*Screenshot: The project window.*  
+*Screenshot: The project window.* <a href="../assets/numericbase/the_project_window.num">Download solution (the_project_window.num)</a>
   
 **Using more than one project window**  
 You can use more than one project window at the same time. All the opened project windows show different views to the same data. To open a new project window, use the add/project menu option.  
   
 <img src="../assets/numericbase/two_proj.gif" width="480" height="300" border="0" alt="">  
-*Animated screenshot: adding a project window*  
+*Animated screenshot: adding a project window* <a href="../assets/numericbase/two_proj.num">Download solution (two_proj.num)</a>
   
 **Using the browser pane.  
 **The browser pane, occupying the left portion of the project window, let you see the various elements of the solution. One of these elements is a **row view** - you can view each row of the table in a separate view.   
   
 <img src="../assets/numericbase/browser_pane.gif" width="480" height="300" border="0" alt="browser pane">  
-*Animated screenshot: Using the browser pane to see the row view.*  
+*Animated screenshot: Using the browser pane to see the row view.* <a href="../assets/numericbase/browser_pane.num">Download solution (browser_pane.num)</a>
   
 You can also use the browser pane to see a table in a separate window. The newly created window is another view to the same data. You can use either window to change the information in the table - the change will be reflected in both views.  
   
 <img border="0" src="../assets/numericbase/open_window.gif" width="480" height="300">  
 *Animated screenshot: using the pane window to open a new view to a table.  
-*  
+* <a href="../assets/numericbase/open_window.num">Download solution (open_window.num)</a>
 **Viewing embedded tables and charts**  
 Cells in a NumericBase table may contain an embedded table, embedded row, or an embedded chart. NumericBase uses a small icon to indicate this situation. You can click the icon to see more information - the browser pane will show you the structure of the data, so you can use it to navigate further.  
   
 <img border="0" src="../assets/numericbase/embeded_table.gif" width="480" height="300">  
-*Animated screenshot: viewing embedded tables.*    
+*Animated screenshot: viewing embedded tables.* <a href="../assets/numericbase/embeded_table.num">Download solution (embeded_table.num)</a>
   
 **Hiding columns**   
 The "is visible" attribute, shown in the row view, let you hide the display of the columns - see the following animated screenshot for an example.  
   
 <img border="0" src="../assets/numericbase/hide_row.gif" width="480" height="300">  
-*Animated screenshot: hiding a column*
+*Animated screenshot: hiding a column* <a href="../assets/numericbase/hide_row.num">Download solution (hide_row.num)</a>
 
 ## The base row
 
@@ -132,7 +130,7 @@ The "is visible" attribute, shown in the row view, let you hide the display of t
 A Formula located at the base row (the row labeled with the "base" icon<img border="0" src="../assets/numericbase/base_icon.gif" width="18" height="16">), controls all the cells at the same column. In the following screenshot, the formula **\=amount/10** in the **tax** column sets the values of the cells across the column to be 10 percent of the corresponding values from the **amount** column.  
   
 <img src="../assets/numericbase/the_base_row.gif" width="493" height="301" border="0" alt="the base row">  
-*Screenshot: the formula **\=amount/10** controls the values of the **tax** column.*  
+*Screenshot: the formula **\=amount/10** controls the values of the **tax** column.* <a href="../assets/numericbase/the_base_row.num">Download solution (the_base_row.num)</a>
   
 Note that the formula **\=amount/10** is the only formula at the column - all the other cells are controlled by this formula.
 
@@ -142,19 +140,19 @@ Note that the formula **\=amount/10** is the only formula at the column - all th
 A formula at the base row controls all the values of the column. You can override this behavior for a specific cell. To do this, you can type your overriding formula at the desired cell - see the following animated screenshot for an example.  
   
 <img src="../assets/numericbase/overidding.gif" width="480" height="300" border="0" alt="">  
-*Animated Screenshot: Overriding by entering a formula at a cell.*  
+*Animated Screenshot: Overriding by entering a formula at a cell.* <a href="../assets/numericbase/overidding.num">Download solution (overidding.num)</a>
   
 After we entered the formula at the cell, NumericBase uses this formula, instead of the formula at the base row, to calculates the value for the cell, as shown in the following screenshot.  
   
 <img src="../assets/numericbase/overidding2.gif" width="480" height="300" border="0" alt="">  
-*Screenshot: NumericBase uses the overriding formula.*  
+*Screenshot: NumericBase uses the overriding formula.* <a href="../assets/numericbase/overidding2.num">Download solution (overidding2.num)</a>
   
 **Remove the overriding formula.**  
 To remove this overriding formula, simply delete the formula from the cell - as shown in the following animated screenshot.  
   
 <img border="0" src="../assets/numericbase/delete_overide.gif" width="480" height="300">  
 *Animated screenshot: removing the overriding formula from the cell  
-*
+* <a href="../assets/numericbase/delete_overide.num">Download solution (delete_overide.num)</a>
 
 ## Color coding
 
@@ -169,7 +167,7 @@ To remove this overriding formula, simply delete the formula from the cell - as 
 **This distinction is important for a quick understanding of the solution. The color coding features enable you to quickly distinguish between the three cell types. The color-coding feature is illustrated in the following screenshot:  
   
 <img border="0" src="../assets/numericbase/color_coding.gif" width="509" height="398">  
-*Screenshot: The color coding feature.*  
+*Screenshot: The color coding feature.* <a href="../assets/numericbase/color_coding.num">Download solution (color_coding.num)</a>
   
 **More color coding**  
 Another color (yellow), is reserved to overridden columns in [instantiated tables](instantiated_tables.htm#view_inst).
@@ -182,13 +180,13 @@ In the following screenshot, we have a column called **tax\_rate**. This column 
   
 <img border="0" src="../assets/numericbase/hide_repeat.gif" width="503" height="300">  
 *screenshot: hide repeating values.  
-*  
+* <a href="../assets/numericbase/hide_repeat.num">Download solution (hide_repeat.num)</a>
 **Overriding a constant value  
 **If you override the constant value, then NumericBase no longer hides the values - see example in the following animated screenshot.  
   
 <img border="0" src="../assets/numericbase/override_repeat.gif" width="480" height="300">  
 *Animated screenshot: Overriding a constant value.  
-*
+* <a href="../assets/numericbase/override_repeat.num">Download solution (override_repeat.num)</a>
 
 ## The summary row.
 
@@ -198,12 +196,12 @@ In the following screenshot, we have a column called **tax\_rate**. This column 
 <img border="0" src="../assets/numericbase/summary.gif" width="480" height="300">  
 *Screenshot: the summary row.  
   
-*  
+* <a href="../assets/numericbase/summary.num">Download solution (summary.num)</a>
 **Overriding the default behavior of the summary row** .  
 If you want a calculation other than the numerical summary, you can enter a different formula. The following  screenshot uses the **avg** function to calculate the average rather than the summary.  
   
 <img border="0" src="../assets/numericbase/avg.gif" width="480" height="300">  
-*Screenshot: using average.*
+*Screenshot: using average.* <a href="../assets/numericbase/avg.num">Download solution (avg.num)</a>
 
 ## Sorting
 
@@ -211,13 +209,13 @@ If you want a calculation other than the numerical summary, you can enter a diff
 You can sort by column, or by row number, by ctrl clicking (clicking while holding the ctrl key) the appropriate column header.  When sorting, the row numbers indicate the original order of the table. Note that some rows (the header row, the base row, the summary row, and the extra row (the one marked with asterisk \*), do not participate in the sort. This is because these rows have special meaning in the table.  
   
 <img border="0" src="../assets/numericbase/sort.gif" width="480" height="300">  
-*Animated screenshot: sorting by ctrl-clicking the column header.*  
+*Animated screenshot: sorting by ctrl-clicking the column header.* <a href="../assets/numericbase/sort.num">Download solution (sort.num)</a>
   
 **Cancel sorting.**  
 Sorting by row number is equivalent to not sorting at all and provides a convenient way to cancel sorting.  
   
 <img border="0" src="../assets/numericbase/cancelsort.gif" width="480" height="300">  
-*Animated screenshot: cancel sorting.*
+*Animated screenshot: cancel sorting.* <a href="../assets/numericbase/cancelsort.num">Download solution (cancelsort.num)</a>
 
 ## Referring to other cells
 
@@ -227,14 +225,14 @@ In the following screenshot, the formula at the base row uses this technique to
 calculate 10 percent of the data at column **amount**
 
 <img alt="" src="../assets/numericbase/refer1.gif">  
-*Screenshot: referring to cells at the same row using column name.*
+*Screenshot: referring to cells at the same row using column name.* <a href="../assets/numericbase/refer1.num">Download solution (refer1.num)</a>
 
 **Referring using combination of column name and row number.**  
 You can also refer to other cells, which are not necessary in the same row, by specifying  
 the column name and row number. This is done using the following syntax:  
 **column\_name\[row\_number\]**.  
 <img alt="" src="../assets/numericbase/refer2.gif">  
-*Screenshot: Specifying column name and row number to refer to another cell*
+*Screenshot: Specifying column name and row number to refer to another cell* <a href="../assets/numericbase/refer2.num">Download solution (refer2.num)</a>
 
 **More info**  
 For more information about referring to other cells, see the [more about referring to other cells](more_about_referring_to_other_cells.htm) page in the “more details” section.
@@ -245,7 +243,7 @@ For more information about referring to other cells, see the [more about referri
 Range formulas let you generate a range of numbers using just one formula. The formula is placed at the base row and generate values across the rows of the table.  
   
 <img border="0" src="../assets/numericbase/range1.gif" width="480" height="300">  
-*Screenshot: range formula.*  
+*Screenshot: range formula.* <a href="../assets/numericbase/range1.num">Download solution (range1.num)</a>
   
 **Temporary rows.  
 **Some range formulas (called strong range formulas) require a minimum number of rows to display the range. If the table doesn't have this minimum number, then NumericBase adds temporary rows so the full range can be displayed. These temporary rows are labeled using the "temporary row indicator" as shown in the last screenshot (the indicator looks like this:<img border="0" src="../assets/numericbase/indicator.gif" width="3" height="8">  ).  
@@ -253,12 +251,12 @@ Range formulas let you generate a range of numbers using just one formula. The f
 The following animated screenshot shows how the temporary rows are automatically added as a response to an entry of a range formula.  
   
 <img border="0" src="../assets/numericbase/range2.gif" width="480" height="300">  
-*Animated screenshot: range formula adds temporary rows.*    
+*Animated screenshot: range formula adds temporary rows.* <a href="../assets/numericbase/range2.num">Download solution (range2.num)</a>
   
 If the temporary rows are no longer needed, then they are removed automatically. For example, if we delete the range formula of the last animated screenshot, then the temporary rows will disappear.  
   
 <img border="0" src="../assets/numericbase/range3.gif" width="480" height="300">  
-*Animated screenshot: the temporary rows disappear.*  
+*Animated screenshot: the temporary rows disappear.* <a href="../assets/numericbase/range3.num">Download solution (range3.num)</a>
   
 **More info**  
 For more information about the range formula, see the [More about range formulas](more_about_range_formulas.htm) page in the "more details" section.
@@ -274,7 +272,7 @@ When this happens, NumericBase sets the value of the cell be a "circular" messag
 In the following screenshot, two cells refer to each other to implement temperature conversion between Celsius and Fahrenheit.  Both cells refer to each other, creating a circular dependency.  
   
 <img border="0" src="../assets/numericbase/circular_alt.gif" width="508" height="338">  
-*Screenshot: Circular dependency between two cells.*  
+*Screenshot: Circular dependency between two cells.* <a href="../assets/numericbase/circular_alt.num">Download solution (circular_alt.num)</a>
   
 **"What you know" modeling**  
 Some problems consist of several values. If you know enough of these values, you can calculate the rest using the relationships that exist among the values. For example, a loan with fixed interest rate and fixed payment consist of four values : interest rate, loan amount, term, and the fixed payment. If you know any 3 of the four values, you can calculate the remaining value.  
@@ -289,7 +287,7 @@ NumericBase let you solve "what you know" problems like these, by using circular
 The following screenshot, uses this trick to do some bi-directional temperature conversions. It convert 10 degree Celsius to 50 degree Fahrenheit, and 100 degree Fahrenheit to 37.777777 degrees Celsius.  
   
 <img border="0" src="../assets/numericbase/circular2.gif" width="503" height="306">  
-*Screenshot: using circular dependency for temperature conversion.*  
+*Screenshot: using circular dependency for temperature conversion.* <a href="../assets/numericbase/circular2.num">Download solution (circular2.num)</a>
   
 **The "alt" operator.  
 **The "alt" operator let you specify several alternative formulas in a cell. NumericBase will use the first formula that does not result in a **(circular)** message value or an error value.   
@@ -304,7 +302,7 @@ The screenshot shows three conversion from three different scales. These convers
 <img border="0" src="../assets/numericbase/circular3.gif" width="537" height="307">  
 *Screenshot: using the alt operator.  
   
-*
+* <a href="../assets/numericbase/circular3.num">Download solution (circular3.num)</a>
 
 ## View source
 
@@ -312,13 +310,13 @@ The screenshot shows three conversion from three different scales. These convers
 **NumericBase saves solutions in a human-readable text format. This format is called the "source code" of the solution, and you can view it to get a better understanding of the solution. To view the source code, either look at the a NumericBase solution file using a text editor, or use the "view source" feature. The view source feature is demonstrated in the following animated screenshot.  
   
 <img border="0" src="../assets/numericbase/view_source.gif" width="480" height="300">  
-*Animated screenshot: viewing source*  
+*Animated screenshot: viewing source* <a href="../assets/numericbase/view_source.num">Download solution (view_source.num)</a>
   
 **Edit the source code.  
 **You can also use the view source feature to edit the solution. The solution changes as you edit the text in the view source window. The following animated screenshot chances the tax rate from 10 percent to 1 percent, by modifying the formula of the **tax** column, using the view source window.  
   
 <img border="0" src="../assets/numericbase/view_source2.gif" width="480" height="300">  
-*Animated screenshot: using the view source dialog to edit  the solution.  
+*Animated screenshot: using the view source dialog to edit  the solution. <a href="../assets/numericbase/view_source2.num">Download solution (view_source2.num)</a>
   
 ***Paste into the view source window.  
 **You can load solution, in addition to the file/open mechanism, by pasting the source code into the view source window. For example, the following source code, is pasted in the following screenshot to load the solution.  
@@ -339,7 +337,7 @@ optimized(40,40) project(Table1);
  *Listing: source code to be paste in the View Source window*  
   
 <img border="1" src="../assets/numericbase/view_source3.gif" width="480" height="300">  
-*Animated screenshot: pasting a solution.*  
+*Animated screenshot: pasting a solution.* <a href="../assets/numericbase/view_source3.num">Download solution (view_source3.num)</a>
   
 **More info**  
 For more information about the source code, see [The NumericBase Language](the_numericbase_language.htm) page in the "more details" section.
@@ -350,7 +348,7 @@ For more information about the source code, see [The NumericBase Language](the_n
 NumericBase let you define more than one table in a solution. To add tables to your solution, use the project window as shown in the following animated screenshot:  
   
 <img src="../assets/numericbase/new_table.gif" width="480" height="300" border="0" alt="">  
-*Animated screenshot: adding a table.*  
+*Animated screenshot: adding a table.* <a href="../assets/numericbase/new_table.num">Download solution (new_table.num)</a>
   
 **Several tables work together.**  
 The different tables in your solution can solve several unrelated problems, or work together to solve a complex problem in the following ways:
@@ -366,7 +364,7 @@ The different tables in your solution can solve several unrelated problems, or w
 NumericBase let you use the clipboard (the cut&paste mechanism) to copy data to and from other applications .  To import data to NumericBase, use your other application to copy the data to the clipboard, and then paste it into one of NumericBase's cells. The following animated screenshot shows copying data from another spreadsheet:  
   
 <img border="0" src="../assets/numericbase/copy_paste.gif" width="480" height="300">  
-*Animated screenshot: Importing data from another spreadsheet.*  
+*Animated screenshot: Importing data from another spreadsheet.* <a href="../assets/numericbase/copy_paste.num">Download solution (copy_paste.num)</a>
   
 **Exporting data to other applications**  
 Exporting data to other application works in the same way - with one restriction. In the current implementation of NumericBase, you can only select a single cell or a continues group of rows.  
@@ -377,13 +375,13 @@ To delete the formula of a single cell, click on the cell and press DELETE (or u
 The following animated screenshot shows deletion of rows:  
   
 <img src="../assets/numericbase/delete_rows.gif" width="480" height="300" border="0" alt="">  
-*Animated Screenshot: deleting rows.*  
+*Animated Screenshot: deleting rows.* <a href="../assets/numericbase/delete_rows.num">Download solution (delete_rows.num)</a>
   
 **Deleting columns**  
 Because the current version of NumericBase does not support selection of columns, you need to use an indirect way to delete columns. To delete columns, use the browser pane to show the row view, and then delete the desired columns - as shown in the following animated screenshot.  
   
 <img src="../assets/numericbase/delete_cols.gif" width="480" height="300" border="0" alt="">  
-*Animated screenshot: deleting columns.*
+*Animated screenshot: deleting columns.* <a href="../assets/numericbase/delete_cols.num">Download solution (delete_cols.num)</a>
 
 ## Windowing Optimized Mode
 
@@ -402,22 +400,22 @@ In NumericBase, child windows have only two of these modes : maximized and free.
 In "optimized mode", the child window adjust it's size automatically to accommodate it's content. In the following animated screenshot, we resize one of the column and the window size is also resized automatically.   
   
 <img border="0" src="../assets/numericbase/expand.gif" width="480" height="300">  
-*Animated screenshot: optimized mode.*  
+*Animated screenshot: optimized mode.* <a href="../assets/numericbase/expand.num">Download solution (expand.num)</a>
   
 If the content grows to more than 600 x 400 pixels, then the child window does not grow further, instead, NumericBase adds scrollbars to let you scroll to see the content.  
   
 <img border="0" src="../assets/numericbase/expand2.gif" width="480" height="300">  
 *Animated screenshot: Scrollbar is added.  
-*  
+* <a href="../assets/numericbase/expand2.num">Download solution (expand2.num)</a>
 To move from optimized mode to free mode, you can resize the borders of the child window. On free mode, the window size is changed only by the user.   
   
 <img border="0" src="../assets/numericbase/expand3.gif" width="480" height="300">  
 *Animated screenshot: moving to free mode.  
-*  
+* <a href="../assets/numericbase/expand3.num">Download solution (expand3.num)</a>
 To go back to optimized mode, you can press the "optimize" title bar button. The "optimize" title bar button shows only in maximized and free mode, and look like this:<img border="0" src="../assets/numericbase/arrow.gif" width="13" height="13">  
   
 <img border="0" src="../assets/numericbase/expand4.gif" width="480" height="300">  
-*Animated Screenshot: going back to optimized mode.*
+*Animated Screenshot: going back to optimized mode.* <a href="../assets/numericbase/expand4.num">Download solution (expand4.num)</a>
 
 ## Windowing Solution layout
 
@@ -425,38 +423,38 @@ To go back to optimized mode, you can press the "optimize" title bar button. The
 **The panel window let you layout, or group together,  related windows so they appear as one unit. To add a window containing the information you want to a panel window, simply drag and drop the window into the panel window. The dropped window will be docked in the panel window - see the following animated screenshot for an example.  
   
 <img border="0" src="../assets/numericbase/panel1.gif" width="480" height="300">  
-*Animated screenshot: docking a window in the panel window.*  
+*Animated screenshot: docking a window in the panel window.* <a href="../assets/numericbase/panel1.num">Download solution (panel1.num)</a>
   
 You can dock more than one window in the panel window.  To do that, drag the window so it's top left corner is hovering on one of the docked  window edges, and release it there.  
   
 <img border="0" src="../assets/numericbase/panel2.gif" width="480" height="300">  
-*Animated screenshot: docking a second window.*  
+*Animated screenshot: docking a second window.* <a href="../assets/numericbase/panel2.num">Download solution (panel2.num)</a>
   
 You can dock a window between two docked window. To do that, drag the window so it's top left corner is hovering between the two docked window, and release it there.  
   
 <img border="0" src="../assets/numericbase/panel3.gif" width="480" height="300">  
-*Animated screenshot: Docking a window between two windows.*  
+*Animated screenshot: Docking a window between two windows.* <a href="../assets/numericbase/panel3.num">Download solution (panel3.num)</a>
   
 You can detach an existing window by dragging it away from the docked position. You can either leave it outside the panel window, or dock it in a new location, as shown in the following screenshot.  
   
 <img border="0" src="../assets/numericbase/panel4.gif" width="480" height="300">  
-*Animated screenshot: detaching a window a docking at a different location.*  
+*Animated screenshot: detaching a window a docking at a different location.* <a href="../assets/numericbase/panel4.num">Download solution (panel4.num)</a>
   
 You can dock a window in an empty location in the panel window. To do that, drag the window so it's top left corner is hovering on the empty location, and release it there.  
   
 <img border="0" src="../assets/numericbase/panel5.gif" width="480" height="300">  
-*Animated screenshot: moving a window to an empty location.*  
+*Animated screenshot: moving a window to an empty location.* <a href="../assets/numericbase/panel5.num">Download solution (panel5.num)</a>
   
 The panel window itself can be docked in another panel window - see the following animated screenshot for an example.  
   
 <img border="0" src="../assets/numericbase/panel6.gif" width="480" height="300">  
-*Animated screenshot: docking a panel window.*  
+*Animated screenshot: docking a panel window.* <a href="../assets/numericbase/panel6.num">Download solution (panel6.num)</a>
   
 A docked Panel window is still functional - for example, you can still dock other windows inside it.   
   
 <img border="0" src="../assets/numericbase/panel7.gif" width="480" height="300">  
 *Animated screenshot: docked panel is functional.  
-*
+* <a href="../assets/numericbase/panel7.num">Download solution (panel7.num)</a>
 
 ## Value types
 
@@ -658,19 +656,19 @@ Unlike other spreadsheets, NumericBase does not display a pop up window to indic
 The following screenshot shows a solution that has a syntax error.  
   
 <img src="../assets/numericbase/syntaxerror.gif" width="480" height="300" border="0" alt="">  
-*Screenshot: formula with a syntax error.*  
+*Screenshot: formula with a syntax error.* <a href="../assets/numericbase/syntaxerror.num">Download solution (syntaxerror.num)</a>
   
 **The "undefined" error message**  
 An "undefined" error happens when you use a name in a formula to refer to a solution element, and there is no solution element in that name. In this case, NumericBase set the value of the cell to an "undefined" error message. See the following screenshot for an example.  
   
 <img src="../assets/numericbase/undefined_error.gif" width="480" height="300" border="0" alt="">  
-*Screenshot: "undefined" error message.*  
+*Screenshot: "undefined" error message.* <a href="../assets/numericbase/undefined_error.num">Download solution (undefined_error.num)</a>
   
 **referring to a cell that contain error**  
 If you refer to a cell that contains an error value, then the value of the referring cell will also be an error value. The error value will show the message "depends on cell that contain error"  
   
 <img src="../assets/numericbase/depends_on.gif" width="480" height="300" border="0" alt="">  
-*Screenshot: Referring to a cell that contains error.*
+*Screenshot: Referring to a cell that contains error.* <a href="../assets/numericbase/depends_on.num">Download solution (depends_on.num)</a>
 
 ## Row Names and column numbers
 
@@ -686,19 +684,19 @@ To name a row, type the row name in the "name column". The name column is not al
 For example, in the following screenshot, there is a project window showing a table containing a name column. The name of this column is **item~name**. This qualifies as a valid name for the name column because it ends with **~name**. The tree labels on the browser pane show the row names, as defined using the name column. This is a friendly substitute to the usual labels that show the row numbers.  
   
 <img src="../assets/numericbase/row_names.gif" width="480" height="300" border="0" alt="">  
-*Screenshot: row names.*  
+*Screenshot: row names.* <a href="../assets/numericbase/row_names.num">Download solution (row_names.num)</a>
   
 **Column numbers**  
 In addition to names, columns also have numbers. To see the column numbers, use the browser pane to see the "[row view](the_project_window.htm)", or use the "show column numbers" option, shown in the following animated screenshot  
   
 <img src="../assets/numericbase/column_numbers.gif" width="480" height="300" border="0" alt="">  
-*Animated screenshot: showing column numbers.*  
+*Animated screenshot: showing column numbers.* <a href="../assets/numericbase/column_numbers.num">Download solution (column_numbers.num)</a>
   
 **The affect of the "special columns".**  
 If your table contains a "special column" (either the [base column](the_base_rules.htm#base_col) or the [name column](#name_col)), then the numbering of the column starts after the rightmost special column, as shown in the following screenshot:  
   
   <img src="../assets/numericbase/column_numbers2.gif" width="480" height="300" border="0" alt="">  
-*Screenshot: Column numbering starts after the rightmost special column.*
+*Screenshot: Column numbering starts after the rightmost special column.* <a href="../assets/numericbase/column_numbers2.num">Download solution (column_numbers2.num)</a>
 
 ## More about referring to other cells
 
@@ -714,7 +712,7 @@ You can refer to cells at the same table using column names, row names, column n
 *Table: referring to cell at the same table*  
   
 <img height="300" alt="" src="../assets/numericbase/refer3.gif" width="480" border="0">*  
-Screenshot: referring to cell at the same table*  
+Screenshot: referring to cell at the same table* <a href="../assets/numericbase/refer3.num">Download solution (refer3.num)</a>
   
 **Referring to elements from other tables**  
 You can refer to elements from other tables. To do that, you need to construct a formula that has two parts. The first part generates a reference to a table and the second part extract information from that reference. The table reference can be to any table in the solution, including the current table, and [instantiated](instantiated_tables.htm) table.  
@@ -725,7 +723,7 @@ For example, the formula **\=Table1.amount** refers to the **amount** column in 
 One way to generate a table reference is to use the table name of the referenced table. Another way is to reference a cell that contain a table reference. The following screenshot illustrate the two ways: The cell containing the formula **\=Table1** uses the first alternative, and cell containing the formula **\=foo** uses the second. Both generate the exact same table reference - to **Table1**, which is incidentally the same table that contain the formulas.  
   
 <img height="300" alt="" src="../assets/numericbase/refer4.gif" width="480" border="0">  
-*Screenshot: getting a table reference*  
+*Screenshot: getting a table reference* <a href="../assets/numericbase/refer4.num">Download solution (refer4.num)</a>
   
 **Referring to values from a table reference.**  
 You can refer to values from a table reference by using the column name, column number, row name, and row number. The following table is showing the different ways of doing this, and the screenshot below show the table, named **Table1**, that used in the examples.  
@@ -736,7 +734,7 @@ You can refer to values from a table reference by using the column name, column 
 *Table: referring to values from other tables*  
   
 <img height="300" alt="" src="../assets/numericbase/refer5.gif" width="480" border="0">  
-*Screenshot: the table used in the examples above*  
+*Screenshot: the table used in the examples above* <a href="../assets/numericbase/refer5.num">Download solution (refer5.num)</a>
   
 **Getting a row reference**  
 If the referenced table does not have a [base column](the_base_rules.htm#base_col), then the formulas
@@ -775,13 +773,13 @@ The base rules let you to use a single formula to control more than one cell. Th
 The base column is analogue to the [base row](the_base_row.htm). A formula located at this column, controls an entire row. To add a base column to your table, add a new column at give it a name that ends with **~base**. See the following screenshot for an example:  
   
 <img src="../assets/numericbase/base_col.gif" width="480" height="300" border="0" alt="">  
-*Screenshot: the base column.*  
+*Screenshot: the base column.* <a href="../assets/numericbase/base_col.num">Download solution (base_col.num)</a>
   
 **Range formulas at the base column**  
 [Range formulas](range_formula.htm) work in the base column, in the same way as they work in the [base row](the_base_row.htm). For example, entering a [strong](more_about_range_formulas.htm#strong_range) range formula at the base column will generate temporary columns:  
   
 <img src="../assets/numericbase/column_range.gif" width="480" height="300" border="0" alt="">  
-*Animated screenshot: creating temporary columns*  
+*Animated screenshot: creating temporary columns* <a href="../assets/numericbase/column_range.num">Download solution (column_range.num)</a>
   
 **Examples**  
 We have two examples for usage of the base column features: one is a [multiplication table](multiplication_table.htm), and the other is [balance sheet](balance_sheet.htm).  
@@ -792,18 +790,18 @@ You can define a table that is based on another table. In this context, the firs
 For example, in the following screenshot **Table2** is based on **Table1**:  
   
 <img src="../assets/numericbase/base_table1.gif" width="480" height="300" border="0" alt="">  
-*Screenshot: base table.*  
+*Screenshot: base table.* <a href="../assets/numericbase/base_table1.num">Download solution (base_table1.num)</a>
   
 A derived table contains all the columns and rows of the base table. It also let you add any additional columns and rows. The cells of the derived table are controlled by the formulas of corresponding cells at the base table. You can override this behavior for a specific cell by setting the cell formula.  
   
 <img src="../assets/numericbase/base_table2.gif" width="480" height="300" border="0" alt="">  
-*Screenshot: Cell uses formula from base table.*  
+*Screenshot: Cell uses formula from base table.* <a href="../assets/numericbase/base_table2.num">Download solution (base_table2.num)</a>
   
 **The inherited column indicator**  
 Some columns of the derived table are due to columns from the base table. These columns are marked using the inherited column indicator <img src="../assets/numericbase/base_field_indicator.gif" width="7" height="9" border="0" alt="">, shown in the following screenshot:  
   
 <img src="../assets/numericbase/base_table3.gif" width="480" height="300" border="0" alt="">  
-*Screenshot: the inherited column indicator.*  
+*Screenshot: the inherited column indicator.* <a href="../assets/numericbase/base_table3.num">Download solution (base_table3.num)</a>
   
 **Base rules priorities**  
 In some cases, more than one base rule is applicable for a cell. For example, a cell can be controlled by a formula at the base table, and by a formula at the base row. In this cases, the formula controlling the cell is determined according to the following priorities:
@@ -834,7 +832,7 @@ You can specify a numeric range using several parameters:
 The following screenshot shows a simple example - the numeric range is specified using the starting number (equals 5) ,and the ending number (equals 10).  
   
 <img border="0" src="../assets/numericbase/range1.gif" width="480" height="300">  
-*Screenshot: range formula.*  
+*Screenshot: range formula.* <a href="../assets/numericbase/range1.num">Download solution (range1.num)</a>
   
 **Numeric range syntax**  
 The numeric range formula has 4 elements that appear in the following order:
@@ -884,13 +882,13 @@ A "**weak**" range formula do not have a fixed number of values. Instead, It dep
 You can also see how a weak range depends on the number of rows in the table in the following screenshot (range formula is **\=range ? to 10 step 3** ). In the animated screenshot, we increase the number of rows by adding [blank rows](entering_data.htm#blank_rows).  
   
 <img src="../assets/numericbase/weak_range.gif" width="480" height="300" border="0" alt="">  
-*Animated screenshot: Weak range depends on the number of rows in the table.*  
+*Animated screenshot: Weak range depends on the number of rows in the table.* <a href="../assets/numericbase/weak_range.num">Download solution (weak_range.num)</a>
   
 **Using more than one strong range in a table**  
 You can use more than one strong range formula in a table. In this case, NumericBase will show all the different combination of range values. See the following screenshot for an example.  
   
 <img src="../assets/numericbase/strong_range1.gif" width="517" height="304" border="0" alt="">  
-*Screenshot: Using two strong data ranges at the same table.*  
+*Screenshot: Using two strong data ranges at the same table.* <a href="../assets/numericbase/strong_range1.num">Download solution (strong_range1.num)</a>
   
 **Data range  
 **Data range let you generate a range of values from the existing values in a column. In this case, only values from cells that has formulas are considered. Also, values from the base row and summary row are not included, even if they have formulas. The syntax of this range has two elements that appear in the following order:
@@ -939,7 +937,7 @@ The following table shows the functions that are unique to NumericBase.
 Some of the build-in functions are demonstrated in the following screenshot:  
   
 <img src="../assets/numericbase/func1.gif" width="480" height="300" border="0" alt="">  
-*Screenshot: some of the build-in functions*  
+*Screenshot: some of the build-in functions* <a href="../assets/numericbase/func1.num">Download solution (func1.num)</a>
   
 **Implicit range**  
 Some functions, such as **row** and **prev**, can not be calculated at the base row. When you use these functions at the base row, as in the above screenshot, the functions evaluate to a **(range)** message. This is called an implicit range because, like in [range formulas](range_formula.htm), it produces different values across the rows of the table.
@@ -967,7 +965,7 @@ Some summary functions produces more than one output value. More specifically, t
 For example, the sort summary function can be used to produce a column that have all the values of another column in sorted order - see the following screenshot for an example. Note that it works independently from the [sorting](sorting.htm) functionality introduced in the "Overview" section  
   
 <img src="../assets/numericbase/sort_func.gif" width="480" height="300" border="0" alt="">  
-*Screenshot: the "sort" summary function*  
+*Screenshot: the "sort" summary function* <a href="../assets/numericbase/sort_func.num">Download solution (sort_func.num)</a>
   
 Other function like this is **mavg(values, num\_points)** , which let you produce a moving average.
 
@@ -979,12 +977,12 @@ The plot function scans the rows of the table and collect the numerical data to 
 The following screenshot shows example of plot usage. To see the actual plot, click the plot icon <img src="../assets/numericbase/plot_icon.gif" border="0" alt="" width="13" height="13"> that is formed at the cell containing the plot formula.  
   
 <img src="../assets/numericbase/plot.gif" width="478" height="402" border="0" alt="">  
-*Screenshot: Using the plot function*  
+*Screenshot: Using the plot function* <a href="../assets/numericbase/plot.num">Download solution (plot.num)</a>
   
 The collect function let you combine several plots into one display. You can use it to collect all the plots as shown in the [Saving account scenarios](saving_account_scenarios.htm) example. You can also use it locally to combine several plots as shown in the following example:  
   
 <img src="../assets/numericbase/plot2.gif" width="480" height="360" border="0" alt="">  
-*Screenshot: using the collect function*
+*Screenshot: using the collect function* <a href="../assets/numericbase/plot2.num">Download solution (plot2.num)</a>
 
 ## User functions
 
@@ -1000,7 +998,7 @@ The body of the user function is defined as a formula in the base row. You can o
 For example, the following screenshot shows a user function named **func(x)**. The body of the function, shown in the base row e of this column, is **\=x\*10**. On the other column there is a formula that uses this function **\=func(45)**. The function body is overridden in row number 2 to be **\=x/2**. The corresponding row that uses this function is now 22.5 instead of 450.  
   
 <img src="../assets/numericbase/user_func.gif" width="480" height="360" border="0" alt="">  
-*Screenshot: using a user function*
+*Screenshot: using a user function* <a href="../assets/numericbase/user_func.num">Download solution (user_func.num)</a>
 
 ## The "find" function
 
@@ -1010,24 +1008,24 @@ This function scans all the different rows of a table and returns a reference to
 For example, the formula **\=find(color="blue").amount** of the following screenshot, scans all the rows of the table, and evaluates the criteria **color="blue"** at the context of the different rows. The first row that matches the criteria is row number 3. Therefore, the value of the entire formula is 30 - the value of the amount column from that row(row number 3).  
   
 <img src="../assets/numericbase/find1.gif" width="480" height="300" border="0" alt="">  
-*Screenshot: the find function.*  
+*Screenshot: the find function.* <a href="../assets/numericbase/find1.num">Download solution (find1.num)</a>
   
 **Different contexts**  
 If the criteria formula has comparison operators (it does not have to), then the find function evaluates the different parts of the formula at different contexts. The formula part that is left of the comparison operator is evaluated at the context of the different rows, and the formula part that is right to a comparison operator is evaluated at the context of the current row. This let you combine values from the current row and match them against values from the different rows of the table.  
   
 For example, the formula **\=find (amount=amount+20).color** of the following screenshot, first evaluates the formula part **amount+20** at the context of the current row (is equals 40), and then matches this criteria, using the equal operator, against the different rows of the table. The first row that matches this criteria is row number 4. The formula then extract the color value from the resulting row reference, so the final result is yellow.  
   
-<img src="../assets/numericbase/find2.gif" width="480" height="300" border="0" alt=""> *Screenshot: The find function evaluates different parts of the criteria in different contexts*  
+<img src="../assets/numericbase/find2.gif" width="480" height="300" border="0" alt=""> *Screenshot: The find function evaluates different parts of the criteria in different contexts* <a href="../assets/numericbase/find2.num">Download solution (find2.num)</a>
   
 If the formula does not extract information from the find function result, then the result of the formula is a reference to the found row:  
   
 <img src="../assets/numericbase/find3.gif" width="480" height="300" border="0" alt="">  
-*Screenshot: the find function returns a row reference*  
+*Screenshot: the find function returns a row reference* <a href="../assets/numericbase/find3.num">Download solution (find3.num)</a>
   
 To see more information about the row, click the row reference icon:  
   
 <img src="../assets/numericbase/find4.gif" width="480" height="300" border="0" alt="">  
-*Animated Screenshot: clicking the row reference icon*
+*Animated Screenshot: clicking the row reference icon* <a href="../assets/numericbase/find4.num">Download solution (find4.num)</a>
 
 ## Instantiated tables
 
@@ -1053,7 +1051,7 @@ temp\_convert(Celsius:=0).Fahrenheit
   
   
 <img src="../assets/numericbase/temp_convert.gif" width="480" height="300" border="0" alt="">  
-*Screenshot: the temp\_convert table used in example*  
+*Screenshot: the temp\_convert table used in example* <a href="../assets/numericbase/temp_convert.num">Download solution (temp_convert.num)</a>
   
 **Evaluation of instantiated table.**  
 When MumericBase evaluates the formula
@@ -1069,13 +1067,13 @@ The following screenshot shows this formula on row 1 of **Table1**. It also show
 , and then extract the value for that table, using the formula **\=prev.Fahrenheit**. The table icon on row 2, indicates a reference the instantiated table.  
   
 <img src="../assets/numericbase/temp_convert2.gif" width="480" height="300" border="0" alt="">  
-*Screenshot: using the temp\_convert table*  
+*Screenshot: using the temp\_convert table* <a href="../assets/numericbase/temp_convert2.num">Download solution (temp_convert2.num)</a>
   
 **Viewing the instantiated table**  
 You can see the instantiated table in more details by clicking it's icon, as shown in the following animated screenshot. Note the different background color of the Celsius column. This color is to indicate that the value was overridden using a instantiated table parameter. This different background color is expansion of the [color coding](color_coding.htm) feature.  
   
 <img src="../assets/numericbase/temp_convert3.gif" width="480" height="300" border="0" alt="">  
-*Screenshot: viewing the instantiated table*  
+*Screenshot: viewing the instantiated table* <a href="../assets/numericbase/temp_convert3.num">Download solution (temp_convert3.num)</a>
   
 **Another example**  
 For a more elaborate example, see the [saving account scenarios](saving_account_scenarios.htm) example - note the formula **Table2(intrest:=interest)** at the tables column.
@@ -1228,7 +1226,7 @@ Display definitions control the graphical layout of the solution. More documenta
 This example shows a multiplication table that is implemented with only three formulas -two range formulas, and one calculation formula **\=x\*y.**  
   
 <img height="390" alt="" src="../assets/numericbase/mult_table.gif" width="480" border="0">  
-*Screenshot: multiplication table*  
+*Screenshot: multiplication table* <a href="../assets/numericbase/mult_table.num">Download solution (mult_table.num)</a>
   
 **Source code**  
 Following is the source code for this example. To use it in your copy of NumericBase, copy and paste it in the [View Source](view_source.htm) window.  
@@ -1250,7 +1248,7 @@ maximized result(Table1);
 You can change the multiplication table by changing the range formulas or the calculation formula. The following animated screenshot shows and example: we change the multiplication table to an "addition table" by changing one formula:  
   
 <img src="../assets/numericbase/mult_table2.gif" width="480" height="348" border="0" alt="">  
-*Animated screenshot: changing from multiplication to addition*
+*Animated screenshot: changing from multiplication to addition* <a href="../assets/numericbase/mult_table2.num">Download solution (mult_table2.num)</a>
 
 ## Saving Account
 
@@ -1267,23 +1265,23 @@ This formula calculates the balance at the end of the year, based on the balance
 Another important formula is the one at the year column: **\=range 1 to term** , this formula is responsible to generate the required rows to show the solution, and to number them accordingly.   
   
 <img border="0" src="../assets/numericbase/savings.gif" width="562" height="386" alt="">  
-*Screenshot: tracking the balance of a saving account.*  
+*Screenshot: tracking the balance of a saving account.* <a href="../assets/numericbase/savings.num">Download solution (savings.num)</a>
   
 The solution also offer a chart showing the balance of the account. To see the chart, we clicked on the plot icon at the rightmost  column of the last screenshot.  
   
 <img border="0" src="../assets/numericbase/savings2.gif" width="480" height="388">  
 *Screenshot: showing the chart of the account balance  
-*  
+* <a href="../assets/numericbase/savings2.num">Download solution (savings2.num)</a>
 **Increasing the investment for a specific year.**  
 Suppose that our investor had a very successful year at year number 5, and she wants to increase the investment for this year to 10000. To do that, we type the number 10000, which will overrides the default of 1000. This will change the entire balance history of the account, as shown in the following animated screenshot.  
   
 <img border="0" src="../assets/numericbase/savings3.gif" width="480" height="356" alt="">  
-*Animated screenshot: increasing the investment for a specific year.*  
+*Animated screenshot: increasing the investment for a specific year.* <a href="../assets/numericbase/savings3.num">Download solution (savings3.num)</a>
   
 This increase is also visible in the chart, featured in the next screenshot.  
   
 <img border="0" src="../assets/numericbase/savings4.gif" width="490" height="427" alt="">  
-*Screenshot: chart of increased investment.*
+*Screenshot: chart of increased investment.* <a href="../assets/numericbase/savings4.num">Download solution (savings4.num)</a>
 
 ## Saving account scenarios
 
@@ -1299,17 +1297,17 @@ The solution is based on the last solution with the addition of another table. T
 
   
 <img border="0" src="../assets/numericbase/savings5.gif" width="527" height="439" alt="">  
-*Screenshot: different interest rate scenarios.*  
+*Screenshot: different interest rate scenarios.* <a href="../assets/numericbase/savings5.num">Download solution (savings5.num)</a>
   
 You can see the a chart showing the balances under different interest rate scenarios, by clicking on the "multi plot" icon in the previous screenshot. This chart is featured in the next screenshot.  
   
 <img border="0" src="../assets/numericbase/savings6.gif" width="490" height="427" alt="">  
 *balances under different interest rate scenarios  
-*  
+* <a href="../assets/numericbase/savings6.num">Download solution (savings6.num)</a>
 You can also see a table showing the balances for a specific scenario, by clicking on of the table icon at column " **tables** " , the following screenshot shows the table for interest rate=0.  
   
 <img border="0" src="../assets/numericbase/savings7.gif" width="490" height="427" alt="">  
-*Screenshot: table for interest rate=0*  
+*Screenshot: table for interest rate=0* <a href="../assets/numericbase/savings7.num">Download solution (savings7.num)</a>
   
 **The source code**  
 Following is the source code for this example. To use it in your copy of NumericBase, copy and paste it in the [View Source](view_source.htm) window.  
@@ -1343,7 +1341,7 @@ optimized(32,44) result(speculate[1].tables);
   
 <img border="0" src="../assets/numericbase/receipt.gif" width="480" height="312" alt="">  
 *Screenshot: the receipt example.  
-*  
+* <a href="../assets/numericbase/receipt.num">Download solution (receipt.num)</a>
 **The cheaper provider  
 **After we got the receipt from the original repair service, we contacted another provider , to review the receipt and to offer a better price. The cheaper provider looked at the receipt and said "all the prices seems reasonable, except the **labor trans rebuild**   - I can make it for $300 instead of $525".   
 The following solution uses just two formulas to add the information about the cheaper provider.  
@@ -1386,12 +1384,12 @@ In the following screenshot, we used two range formulas to create all the nine p
   
 <img border="0" src="../assets/numericbase/trend1.gif" width="480" height="338">  
 *Screenshot: creating market/stock trend combination using data range  
-*  
+* <a href="../assets/numericbase/trend1.num">Download solution (trend1.num)</a>
 We are now ready to add our trading policy, which depends on the market and stock trend. To do this, we add a new column, titled "policy", that lets us type in our trading policy for specific conditions:  
   
 <img border="0" src="../assets/numericbase/trend2.gif" width="480" height="338">  
 *Screenshot: Adding policy column to the decision table.  
-*  
+* <a href="../assets/numericbase/trend2.num">Download solution (trend2.num)</a>
   
 **Source code**  
 Following is the source code for this example. To use it in your copy of NumericBase, copy and paste it in the [View Source](view_source.htm) window.  
@@ -1424,13 +1422,13 @@ The example show a balance sheet for a hypothetical company. It uses the name co
 The actual data is entered in the data columns( **year1**, **year2**), these columns contains only the actual numbers for the specific years, and are using the formulas that we define at the base column to calculate the calculated fields.  
   
 <img height="484" alt="" src="../assets/numericbase/balance.gif" width="480" border="0">  
-*Screenshot: The balance sheet example*  
+*Screenshot: The balance sheet example* <a href="../assets/numericbase/balance.num">Download solution (balance.num)</a>
   
 **Making predications**  
 The following screenshot is based on the above, with one modification: instead of actual values in the **revenue** row, we use an assumption that the revenue is growing 10 percent a year, starting with 200. We do this by adding the formula **\=revenue\[col-1\]\*1.1** at the revenue column and the base column. (The range messages are because the formula is an [implicit range](functions.htm#implicit_range))  
   
 <img src="../assets/numericbase/balance2.gif" width="480" height="484" border="0" alt="">  
-*Screenshot: revenue is growing 10 percent a year*  
+*Screenshot: revenue is growing 10 percent a year* <a href="../assets/numericbase/balance2.num">Download solution (balance2.num)</a>
   
 **The source code**  
 Following is the source code for this example. To use it in your copy of NumericBase, copy and paste it in the [View Source](view_source.htm) window.  
