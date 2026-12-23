@@ -163,10 +163,23 @@ function render_embed(topic_id: number, title: string): string {
 	(function(){
 		var frame=document.getElementById("discourse-embed-frame");
 		if(!frame)return;
+		var recenter_until=0;
+		function center_frame(){
+			var rect=frame.getBoundingClientRect();
+			window.scrollTo(0,window.scrollY+rect.top+rect.height/2-window.innerHeight/2);
+		}
+		window.addEventListener("blur",function(){
+			window.setTimeout(function(){
+				if(document.activeElement!==frame)return;
+				recenter_until=Date.now()+6000;
+				center_frame();
+			},150);
+		});
 		window.addEventListener("message",function(event){
 			if(event.origin!=="${forum_url}"||!event.data)return;
 			if(event.data.type==="discourse-resize"&&event.data.height){
 				frame.style.height=event.data.height+"px";
+				if(Date.now()<recenter_until)center_frame();
 				return;
 			}
 			if(event.data.type==="discourse-scroll"&&event.data.top){
